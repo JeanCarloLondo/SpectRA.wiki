@@ -128,3 +128,126 @@ The SpectRA system will serve multiple types of users, each with a slightly diff
 ----
 
 # **Interface Design (Daniel)**
+# Sección 2. Determinación de Necesidades - Requisitos Funcionales
+
+## 2.1 Técnicas de Elicitación de Requerimientos
+
+Para determinar los principales requisitos funcionales del sistema **SpectRA**, se utilizaron las siguientes técnicas de elicitación:
+
+### 2.1.1 Técnicas Empleadas
+
+1. **Análisis de Stakeholders**: Identificación y análisis de los diferentes tipos de usuarios (estudiantes nuevos, visitantes, personal universitario, estudiantes prospectivos).  
+2. **Casos de Uso**: Definición de escenarios de interacción para cada tipo de usuario.  
+3. **Análisis del Contexto**: Evaluación del ecosistema tecnológico y las limitaciones del entorno universitario.  
+4. **Benchmarking**: Revisión de soluciones AR similares en el mercado educativo.  
+
+---
+
+## 2.2 Requisitos Funcionales
+
+A continuación se documentan los requisitos funcionales identificados, organizados por categorías principales:
+
+> **Total de Requisitos**: 18 requisitos funcionales distribuidos en 6 categorías principales
+
+### 2.2.1 RF-01: Reconocimiento y Visualización AR
+
+| **ID** | **Nombre** | **Descripción** | **Prioridad** | **Criterios de Aceptación** |
+|--------|------------|-----------------|---------------|-----------------------------|
+| RF-01.1 | Reconocimiento de Edificios | El sistema debe ser capaz de reconocer edificios del campus mediante la cámara del dispositivo móvil | **Alta** | • Reconoce edificios principales con precisión >90%<br>• Tiempo de reconocimiento <3 segundos<br>• Funciona en diferentes condiciones de iluminación |
+| RF-01.2 | Visualización de Modelos 3D | El sistema debe superponer modelos 3D interactivos sobre los edificios reconocidos | **Alta** | • Modelos 3D renderizados en tiempo real<br>• Alineación precisa con la estructura física<br>• Frame rate estable (>24 FPS) |
+| RF-01.3 | Overlays Informativos | El sistema debe mostrar información contextual mediante overlays visuales | **Alta** | • Información clara y legible<br>• Posicionamiento coherente con el objeto<br>• Contenido actualizable dinámicamente |
+
+### 2.2.2 RF-02: Gestión de Contenido e Información
+
+| **ID** | **Nombre** | **Descripción** | **Prioridad** | **Criterios de Aceptación** |
+|--------|------------|-----------------|---------------|-----------------------------|
+| RF-02.1 | Información de Edificios | El sistema debe mostrar información básica de cada edificio (nombre, servicios, horarios) | **Alta** | • Información completa y actualizada<br>• Formato estructurado y consistente<br>• Disponible offline para edificios principales |
+| RF-02.2 | Contenido Histórico | El sistema debe proporcionar contexto histórico de edificios y espacios relevantes | **Media** | • Datos históricos verificados<br>• Presentación multimedia (texto, imágenes)<br>• Contenido educativo apropiado |
+| RF-02.3 | Servicios y Horarios | El sistema debe mostrar servicios disponibles y horarios de funcionamiento | **Alta** | • Información de horarios en tiempo real<br>• Estado actual de servicios (abierto/cerrado)<br>• Contacto y ubicación específica |
+
+### 2.2.3 RF-03: Navegación y Wayfinding
+
+| **ID** | **Nombre** | **Descripción** | **Prioridad** | **Criterios de Aceptación** |
+|--------|------------|-----------------|---------------|-----------------------------|
+| RF-03.1 | Flechas Direccionales AR | El sistema debe mostrar flechas direccionales AR para guiar al usuario | **Alta** | • Direcciones precisas basadas en GPS<br>• Flechas visibles y distinguibles<br>• Actualización en tiempo real del recorrido |
+| RF-03.2 | Rutas Optimizadas | El sistema debe calcular rutas óptimas entre ubicaciones del campus | **Media** | • Algoritmo de ruta más corta<br>• Consideración de accesibilidad<br>• Rutas alternativas disponibles |
+| RF-03.3 | Puntos de Interés | El sistema debe identificar y marcar puntos de interés relevantes | **Media** | • POIs categorizados (académico, recreativo, servicios)<br>• Filtros por tipo de interés<br>• Información detallada de cada POI |
+
+### 2.2.4 RF-04: Gestión de Usuarios y Perfiles
+
+| **ID** | **Nombre** | **Descripción** | **Prioridad** | **Criterios de Aceptación** |
+|--------|------------|-----------------|---------------|-----------------------------|
+| RF-04.1 | Modo Visitante | El sistema debe funcionar sin registro para visitantes ocasionales | **Alta** | • Acceso inmediato sin cuenta<br>• Funcionalidades básicas disponibles<br>• Experiencia fluida para tours |
+| RF-04.2 | Perfiles de Usuario | El sistema debe permitir diferentes tipos de perfil (estudiante, visitante, staff) | **Media** | • Personalización por tipo de usuario<br>• Contenido relevante según perfil<br>• Preferencias guardadas localmente |
+| RF-04.3 | Modo Administrador | El sistema debe incluir funcionalidades administrativas para el personal | **Baja** | • Verificación de contenido AR<br>• Acceso a métricas de uso<br>• Reportes de problemas técnicos |
+
+### 2.2.5 RF-05: Contenido Multimedia e Interactividad
+
+| **ID** | **Nombre** | **Descripción** | **Prioridad** | **Criterios de Aceptación** |
+|--------|------------|-----------------|---------------|-----------------------------|
+| RF-05.1 | Galería Multimedia | El sistema debe mostrar fotos, videos y animaciones relacionadas con cada ubicación | **Media** | • Soporte para múltiples formatos<br>• Carga optimizada según conexión<br>• Interfaz intuitiva para navegación |
+| RF-05.2 | Enlaces Externos | El sistema debe proporcionar enlaces a recursos adicionales y sitios web oficiales | **Media** | • Validación de enlaces activos<br>• Apertura en navegador integrado<br>• Enlaces categorizados por relevancia |
+| RF-05.3 | Tours Temáticos | El sistema debe ofrecer recorridos predefinidos según intereses específicos | **Baja** | • Tours por facultades/programas<br>• Tour histórico del campus<br>• Tour de servicios estudiantiles |
+
+### 2.2.6 RF-06: Funcionalidades Técnicas y Rendimiento
+
+| **ID** | **Nombre** | **Descripción** | **Prioridad** | **Criterios de Aceptación** |
+|--------|------------|-----------------|---------------|-----------------------------|
+| RF-06.1 | Compatibilidad Móvil | El sistema debe funcionar en dispositivos Android e iOS | **Alta** | • Compatible con Android 8.0+<br>• Compatible con iOS 12.0+<br>• Optimizado para diferentes tamaños de pantalla |
+| RF-06.2 | Funcionamiento Offline | El sistema debe mantener funcionalidades básicas sin conexión a internet | **Media** | • Contenido principal disponible offline<br>• Sincronización al recuperar conexión<br>• Indicadores claros de estado de conexión |
+| RF-06.3 | Geolocalización | El sistema debe utilizar GPS para mejorar la precisión del reconocimiento AR | **Alta** | • Integración con servicios de ubicación<br>• Precisión de ubicación <5 metros<br>• Manejo de permisos de ubicación |
+
+---
+
+## 2.3 Proceso de Documentación
+
+### 2.3.1 Metodología Utilizada
+
+1. **Identificación de Stakeholders**: Se definieron claramente los diferentes tipos de usuarios y sus necesidades específicas.  
+2. **Mapeo de Casos de Uso**: Cada requisito fue derivado de escenarios reales de uso del sistema.  
+3. **Priorización MoSCoW**: Los requisitos fueron clasificados como Alta, Media o Baja prioridad según su impacto en la funcionalidad core.  
+4. **Criterios de Aceptación**: Cada requisito incluye criterios medibles y verificables para su validación.  
+
+### 2.3.2 Evidencias Adjuntas
+
+- Análisis de usuarios objetivo documentado en la Sección 1  
+- Diagramas de contexto del sistema  
+- Procesos de interacción por tipo de usuario  
+- Glosario de términos técnicos  
+
+### 2.3.3 Trazabilidad
+
+Todos los requisitos funcionales están alineados con:  
+
+- Los objetivos del problema identificado (navegación en campus universitarios)  
+- Las capacidades técnicas de AR propuestas  
+- Las limitaciones del contexto de hardware y software  
+- Las expectativas de experiencia de usuario para cada perfil identificado  
+
+---
+
+## 2.4 Resumen Ejecutivo
+
+### 2.4.1 Distribución por Categorías
+
+| **Categoría** | **Total RF** | **Alta** | **Media** | **Baja** |
+|---------------|-------------|----------|-----------|----------|
+| Reconocimiento AR | 3 | 3 | 0 | 0 |
+| Gestión Contenido | 3 | 2 | 1 | 0 |
+| Navegación | 3 | 1 | 2 | 0 |
+| Gestión Usuarios | 3 | 1 | 1 | 1 |
+| Multimedia | 3 | 0 | 2 | 1 |
+| Técnicas | 3 | 2 | 1 | 0 |
+| **TOTAL** | **18** | **9** | **7** | **2** |
+
+### 2.4.2 Prioridades del Proyecto
+
+1. **Requisitos de Prioridad Alta (9 requisitos)**: Funcionalidades core del sistema AR que deben implementarse en la primera fase.  
+2. **Requisitos de Prioridad Media (7 requisitos)**: Funcionalidades que mejoran la experiencia del usuario y se implementarán en fases posteriores.  
+3. **Requisitos de Prioridad Baja (2 requisitos)**: Funcionalidades avanzadas para versiones futuras del sistema.  
+
+---
+
+**Nota**: Esta documentación de requisitos funcionales servirá como base para las siguientes fases del proyecto: User Story Mapping, diseño de arquitectura e interfaces de usuario.  
+
+
