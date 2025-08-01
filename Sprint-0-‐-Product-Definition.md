@@ -149,8 +149,6 @@ To determine the main functional requirements of the **SpectRA** system, the fol
 
 ### 2.1.5 Identified Functional Requirements
 
-> **Total Requirements**: 13 functional requirements distributed across 5 main categories  
-
 #### RF-01: AR Recognition and Visualization
 
 | **ID** | **Name** | **Description** | **Priority** | **Acceptance Criteria** |
