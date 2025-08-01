@@ -115,7 +115,7 @@ The SpectRA system will serve multiple types of users, each with a slightly diff
 | **Mobile Device Sensors**  | Hardware components such as the camera, accelerometer, and gyroscope that enable AR interactions by detecting motion and orientation.              |
 
 ----
-# Sección 2. Determinación de Necesidades - Requisitos Funcionales
+# Sección 2. Determinación de Necesidades
 
 ## 2.1 Técnicas de Elicitación de Requerimientos
 
@@ -123,7 +123,7 @@ Para determinar los principales requisitos funcionales del sistema **SpectRA**, 
 
 ### 2.1.1 Técnicas Empleadas
 
-1. **Análisis de Stakeholders**: Identificación de los diferentes usuarios (estudiantes nuevos, visitantes, personal universitario, estudiantes prospectivos).  
+1. **Análisis de Stakeholders**: Identificación de los diferentes usuarios (estudiantes nuevos, visitantes, personal universitario).  
 2. **Casos de Uso**: Definición de escenarios de interacción para cada tipo de usuario.  
 3. **Análisis del Contexto**: Evaluación del ecosistema tecnológico y las limitaciones del entorno universitario.  
 4. **Benchmarking**: Revisión de aplicaciones AR educativas existentes para extraer buenas prácticas.  
@@ -137,9 +137,8 @@ Para determinar los principales requisitos funcionales del sistema **SpectRA**, 
 
 ### 2.1.3 Cronograma de Elicitación
 
-- **Semana 1**: Identificación de stakeholders y definición inicial de necesidades.  
-- **Semana 2**: Redacción de casos de uso y validación con el equipo.  
-- **Semana 3**: Revisión y priorización de requisitos.  
+- **Semana 1**: Identificación de stakeholders y definición inicial de sus necesidades, seguida de la redacción de casos de uso.
+- **Semana 2**: Validación con el equipo, Revisión y priorización de requisitos.
 
 ### 2.1.4 Evidencias Adjuntas
 
