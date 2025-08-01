@@ -1,0 +1,130 @@
+# **Section 1. Project Overview**
+
+| **Section** | **Details** |
+|--------------------------------------------|-----------------------------------------------------|
+| **Problem Description and Software Solution** | Navigating large university campuses can often be confusing for new students and visitors, especially when trying to locate specific buildings, services, or offices. Traditional maps and signage are static, limited in interactivity, and often outdated. This lack of dynamic orientation tools can create frustration and reduce engagement with the campus environment. SpectRA addresses this challenge by proposing a mobile augmented reality (AR) solution that transforms the way people explore and understand the university campus. The software allows users to point their mobile device's camera at physical structures to reveal interactive 3D models and informative overlays in real time. These digital elements may include names, historical context, office hours, service availability, and links to additional content. This immersive experience not only improves wayfinding and access to information, but also enhances the sense of connection with the institution. By merging physical reality with digital augmentation, SpectRA creates a smarter, more engaging campus tour experience that aligns with modern expectations of interactivity and accessibility.|
+----
+### Team Members and Roles
+
+| **Name**                      | **Institutional Email**        | **Role(s)**                          |
+|------------------------------|--------------------------------|--------------------------------------|
+| Jean Carlo Londoño Ocampo    | jclondonoo@eafit.edu.co        | Scrum Master & Architect             |
+| Alejandro Garcés Ramírez     | agarcesr@eafit.edu.co          | Developer                            |
+| Tomás Londoño Lopera         | tlondonol1@eafit.edu.co        | Developer                            |
+| Emanuel Gonzales Quintero    | egonzalezq@eafit.edu.co        | Product Designer & Tester            |
+| Daniel Zapata Acevedo        | dzapataa3@eafit.edu.co         | UX Designer                          |
+----
+### Target Audience and System Context
+
+#### Target Users
+
+The main users who will interact with the system include:
+
+- **New Students**: First-time visitors and freshmen who are unfamiliar with the campus and need help locating classrooms, offices, or service points.
+- **Visitors and Tour Groups**: External individuals attending events, open house days, or guided tours who can benefit from interactive navigation and informative overlays.
+- **University Staff and Administrators**: Personnel interested in showcasing campus spaces, facilities, and institutional information in an innovative and accessible way.
+- **Prospective Students**: High school graduates and potential applicants who want to explore the campus before enrollment.
+
+#### System Context
+
+SpectRA will interact with the following software and hardware components:
+
+**Hardware:**
+- Mobile devices (smartphones or tablets) with camera access and internet connectivity.
+- Optional: University-installed AR markers or signs to assist with physical space recognition (if needed).
+
+**Software:**
+- Mobile Operating Systems: Android and iOS
+- AR Development Platform: Unity + AR Foundation (or alternative AR SDKs like Vuforia or ARCore/ARKit)
+- Backend: Cloud-based database for dynamic content management (e.g., Firebase, Supabase, or custom backend)
+- API services (optional): For geolocation, analytics, or push notifications
+
+#### Context Diagram 
+
+<img width="731" height="441" alt="ContextDiagram - SpectRA" src="https://github.com/user-attachments/assets/c4673f27-606e-46f0-bdaf-4833c79cf958" />
+
+----
+
+### Interaction Process Description
+
+The SpectRA system will serve multiple types of users, each with a slightly different interaction process. Below is a description of how each user type interacts with the system:
+
+#### New Students
+
+**Goal:** Explore the campus and locate specific buildings or services.
+
+1. Open the SpectRA mobile application.
+2. Grant camera and location permissions.
+3. Point the device at a building or area within the campus.
+4. The AR system recognizes the structure.
+5. 3D model and overlays are displayed, showing:
+   - Building name
+   - Services inside
+   - Schedule and historical data
+6. User interacts with buttons or icons to expand information.
+7. Follow directional AR arrows to navigate to another location.
+
+---
+
+#### Visitors / Tour Participants
+
+**Goal:** Receive an informative, immersive campus tour.
+
+1. Launch SpectRA app during a guided or self-guided tour.
+2. Scan markers or point camera at buildings.
+3. Access basic info overlays, photos, and links.
+4. View rich media like animations or videos related to the university.
+5. Use the app’s navigation assistant to move through different tour points.
+
+---
+
+#### University Staff & Administrators
+
+**Goal:** Review or manage educational/administrative spaces through AR.
+
+1. Use the SpectRA app in admin mode (future feature).
+2. Scan building to verify current info and overlays.
+3. Access extended metadata (maintenance info, room booking, etc.).
+4. Optionally contribute content updates to CMS through a web portal.
+
+---
+
+#### Prospective Students
+
+**Goal:** Learn about the campus environment before enrolling.
+
+1. Download SpectRA from a promotional site or QR code.
+2. Use the app in "remote exploration" mode (planned feature).
+3. Browse 3D models of campus buildings.
+4. Tap to reveal programs offered, testimonials, or video tours.
+----
+
+### Glossary of Terms
+
+| **Term**                   | **Definition**                                                                                                                                      |
+|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Augmented Reality (AR)** | A technology that overlays digital content (such as images, 3D models, or information) onto the physical world through a device's camera.          |
+| **SpectRA**                | The name of the project. It stands for an immersive AR-based guide system designed to enhance the campus experience for students and visitors.     |
+| **3D Model**               | A digital representation of a physical object or space, used in SpectRA to represent buildings or structures on campus.                           |
+| **Overlay**                | Visual elements (e.g., labels, icons, animations) superimposed on the camera view to provide additional context or information.                   |
+| **CMS (Content Management System)** | A backend platform that allows for the management, organization, and dynamic delivery of digital content to the SpectRA application.        |
+| **Geolocation**            | The process of determining a device’s physical location using GPS or other location-based services.                                                |
+| **AR Marker**              | A visual or spatial reference (like a QR code or image) used to help the AR system recognize and align digital content with the physical world.     |
+| **Unity**                  | A cross-platform game engine used for developing 2D and 3D applications, including AR experiences.                                                  |
+| **User Experience (UX)**   | The overall experience and satisfaction a user has when interacting with the application, including its usability and design.                      |
+| **Mobile Device Sensors**  | Hardware components such as the camera, accelerometer, and gyroscope that enable AR interactions by detecting motion and orientation.              |
+
+----
+# **Section 2. Needs Determination (Tomas & Alejandro)**
+
+----
+
+# **Section 3. User Story Mapping and Backlog Product (Emanuel & developers)**
+
+----
+
+# **Architecture Design (Jean)**
+
+----
+
+# **Interface Design (Daniel)**
