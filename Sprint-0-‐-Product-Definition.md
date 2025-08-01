@@ -117,11 +117,11 @@ The SpectRA system will serve multiple types of users, each with a slightly diff
 ----
 # Section 2. Needs Determination
 
-## 2.1 Requirements Elicitation Techniques
+## 2.1 Functional Requirements
 
-To determine the main functional requirements of the **SpectRA** system, the following elicitation techniques were applied:
+To determine the main functional requirements of the **SpectRA** system, the following activities and documentation were carried out.
 
-### 2.1.1 Techniques Used
+### 2.1.1 Requirements Elicitation Techniques
 
 1. **Stakeholder Analysis**: Identification of different user types (new students, visitors, university staff).  
 2. **Use Cases**: Definition of interaction scenarios for each user type.  
@@ -147,15 +147,11 @@ To determine the main functional requirements of the **SpectRA** system, the fol
 - Interaction processes by user type.  
 - Glossary of technical terms.  
 
----
-
-## 2.2 Functional Requirements
-
-Below are the functional requirements identified, organized by main categories:
+### 2.1.5 Identified Functional Requirements
 
 > **Total Requirements**: 13 functional requirements distributed across 5 main categories  
 
-### 2.2.1 RF-01: AR Recognition and Visualization
+#### RF-01: AR Recognition and Visualization
 
 | **ID** | **Name** | **Description** | **Priority** | **Acceptance Criteria** |
 |--------|----------|-----------------|--------------|--------------------------|
@@ -163,7 +159,7 @@ Below are the functional requirements identified, organized by main categories:
 | RF-01.2 | 3D Model Visualization | The system must overlay interactive 3D models on recognized buildings | **High** | • Real-time rendering<br>• Frame rate >24 FPS |
 | RF-01.3 | Informative Overlays | The system must display contextual information about the building | **High** | • Clear and legible information<br>• Dynamic content |
 
-### 2.2.2 RF-02: Content and Information Management
+#### RF-02: Content and Information Management
 
 | **ID** | **Name** | **Description** | **Priority** | **Acceptance Criteria** |
 |--------|----------|-----------------|--------------|--------------------------|
@@ -171,14 +167,14 @@ Below are the functional requirements identified, organized by main categories:
 | RF-02.2 | Historical Content | The system must provide historical context for relevant buildings | **Medium** | • Verified data<br>• Multimedia presentation |
 | RF-02.3 | Services and Schedules | The system must display available services and operating hours | **High** | • Current service status<br>• Visible schedules |
 
-### 2.2.3 RF-03: Navigation and Wayfinding
+#### RF-03: Navigation and Wayfinding
 
 | **ID** | **Name** | **Description** | **Priority** | **Acceptance Criteria** |
 |--------|----------|-----------------|--------------|--------------------------|
 | RF-03.1 | AR Directional Arrows | The system must display AR arrows to guide the user | **High** | • Accurate directions<br>• Real-time updates |
 | RF-03.3 | Points of Interest | The system must mark relevant points of interest | **Medium** | • Categorized POIs<br>• Basic information available |
 
-### 2.2.4 RF-04: User and Profile Management
+#### RF-04: User and Profile Management
 
 | **ID** | **Name** | **Description** | **Priority** | **Acceptance Criteria** |
 |--------|----------|-----------------|--------------|--------------------------|
@@ -186,18 +182,14 @@ Below are the functional requirements identified, organized by main categories:
 | RF-04.2 | User Profiles | The system must allow different profiles (student, visitor, staff) | **Medium** | • Profile-adapted content<br>• Saved preferences |
 | RF-04.3 | Admin Mode | The system must include features for administrative staff | **Low** | • Content verification<br>• Access to usage metrics |
 
-### 2.2.5 RF-05: Multimedia Content and Interactivity
+#### RF-05: Multimedia Content and Interactivity
 
 | **ID** | **Name** | **Description** | **Priority** | **Acceptance Criteria** |
 |--------|----------|-----------------|--------------|--------------------------|
 | RF-05.1 | Multimedia Gallery | The system must display photos and videos related to each location | **Medium** | • Support for common formats<br>• Optimized loading |
 | RF-05.2 | External Links | The system must provide links to additional resources | **Medium** | • Active links<br>• Opens in integrated browser |
 
----
-
-## 2.3 Executive Summary
-
-### 2.3.1 Distribution by Category
+### 2.1.6 Executive Summary
 
 | **Category** | **Total RF** | **High** | **Medium** | **Low** |
 |--------------|--------------|----------|------------|---------|
@@ -207,6 +199,7 @@ Below are the functional requirements identified, organized by main categories:
 | User Management | 3 | 1 | 1 | 1 |
 | Multimedia | 2 | 0 | 2 | 0 |
 | **TOTAL** | **13** | **7** | **5** | **1** |
+
 
 ----
 
