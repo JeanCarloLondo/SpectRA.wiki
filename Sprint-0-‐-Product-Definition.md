@@ -117,19 +117,6 @@ The SpectRA system will serve multiple types of users, each with a slightly diff
 ----
 # **Section 2. Needs Determination (Tomas & Alejandro)**
 
-----
-
-# **Section 3. User Story Mapping and Backlog Product (Emanuel & developers)**
-
-----
-
-# **Architecture Design (Jean)**
-
-----
-
-# **Interface Design (Daniel)**
-# Sección 2. Determinación de Necesidades - Requisitos Funcionales
-
 ## 2.1 Técnicas de Elicitación de Requerimientos
 
 Para determinar los principales requisitos funcionales del sistema **SpectRA**, se utilizaron las siguientes técnicas de elicitación:
@@ -251,3 +238,16 @@ Todos los requisitos funcionales están alineados con:
 **Nota**: Esta documentación de requisitos funcionales servirá como base para las siguientes fases del proyecto: User Story Mapping, diseño de arquitectura e interfaces de usuario.  
 
 
+
+
+----
+
+# **Section 3. User Story Mapping and Backlog Product (Emanuel & developers)**
+
+----
+
+# **Architecture Design (Jean)**
+
+----
+
+# **Interface Design (Daniel)**
