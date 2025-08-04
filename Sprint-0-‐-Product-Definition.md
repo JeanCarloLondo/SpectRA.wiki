@@ -205,7 +205,7 @@ To determine the main functional requirements of the **SpectRA** system, the fol
 
 ----
 
-# **Section 4. Architecture Design (Jean)**
+# **Section 4. Architecture Design**
 
 ## 4.1 System Architecture Design – Scope
 
@@ -300,6 +300,64 @@ By limiting the MVP to the above scope, the project aims to deliver a focused an
 ## 4.5 System Components Diagram
 
 ![System Components Diagram](https://github.com/user-attachments/assets/d93b422b-800c-4ccf-a39c-dad85fc180f5)
+
+## Design Justification
+
+The proposed architecture for the SpectRA system adopts a mobile-first, cloud-integrated design optimized for real-time augmented reality experiences. The solution consists of three main containers: the SpectRA Mobile App, Firebase Cloud, and Google ARCore Services.
+
+**1. Mobile Client (SpectRA Mobile App)**
+
+Built with Unity Engine and AR Foundation, the mobile client runs on Android devices and serves as the primary user interface for all interactions. It incorporates:
+
+**Languages:** C# for Unity scripting and Java/Kotlin for Android-specific integrations.
+
+**Package Management:** Unity Package Manager (UPM) for structured dependency management.
+
+**Framework & Libraries:** Firebase SDK for backend communication, TextMeshPro for enhanced UI text rendering, and ARCore SDK for device tracking and AR visualization.
+
+**Modules:**
+
+ar_module – Handles AR recognition, rendering of 3D models, and overlay placement.
+
+content_module – Manages retrieval and display of building information, historical data, and media assets.
+
+auth_module – Provides authentication and role-based content access.
+
+**2. Firebase Cloud (Backend and Storage)**
+
+Hosted on Google’s cloud infrastructure, Firebase provides a scalable, secure, and low-latency backend:
+
+Firestore Database stores structured entities:
+
+**USER** – Profile data, preferences, and roles.
+
+**BUILDING** – Main campus structures with metadata.
+
+**POI** – Points of Interest for navigation and AR markers.
+
+**HISTORICAL_CONTENT** – Verified historical information linked to locations.
+
+**MEDIA_ASSET** – Images, videos, and multimedia content for AR overlays.
+
+**Firebase Storage** optimizes media delivery to ensure smooth performance.
+
+**3. Google ARCore Services (External Service)**
+
+Provides device-level AR tracking, environmental understanding, and camera pose estimation. Integration with ARCore ensures high-accuracy recognition and stable AR overlays across a wide range of Android devices.
+
+**4. Alignment with Non-Functional Requirements**
+
+**Security:** All communications use HTTPS, with Firebase Authentication for secure and role-based access.
+
+**Performance: **AR rendering at >24 FPS, recognition time under 3 seconds, and minimal latency for database queries.
+
+**Usability:** Clear UI elements with TextMeshPro, intuitive AR interactions, and real-time feedback.
+
+**Scalability:** Firebase automatically adjusts to varying user loads without manual infrastructure management.
+
+**Maintainability:** Modular Unity project structure with UPM dependency management allows easy updates and testing.
+
+By combining a lightweight, modular mobile client with a serverless, scalable backend and ARCore’s high-precision tracking, this architecture ensures that SpectRA delivers an immersive, responsive, and reliable AR experience aligned with both functional and non-functional requirements.
 
 ----
 
