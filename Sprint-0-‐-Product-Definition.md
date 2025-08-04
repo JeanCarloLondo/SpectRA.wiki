@@ -243,7 +243,7 @@ The scope of the architecture design for the MVP (Minimum Viable Product) is foc
 
 By limiting the MVP to the above scope, the project aims to deliver a focused and testable solution that validates the core AR experience, while laying a scalable foundation for future development.
 
-# 4.2 System Dimensions and Non-Functional Requirements
+## 4.2 System Dimensions and Non-Functional Requirements
 
 | **Metric**                 | **Description**                                                                 |
 |---------------------------|---------------------------------------------------------------------------------|
@@ -264,6 +264,18 @@ By limiting the MVP to the above scope, the project aims to deliver a focused an
 | Maintainability    | - Modular microservices.<br>- Documented APIs and architecture.                                   |
 | Portability        | - Android-focused MVP.<br>- Dockerized backend for cross-environment support.                     |
 
+## 4.3 Domaing Modeling
+
+| **Entity**       | **Description**                                                                 |
+|------------------|---------------------------------------------------------------------------------|
+| User             | Represents the person interacting with the AR app (student, visitor, staff).    |
+| ARContent        | 3D models or media that represent university buildings or places.               |
+| Location         | Physical point within the campus where AR content is triggered.                |
+| Session          | Tracks a user's interaction with the AR experience.                             |
+| Admin            | User with permissions to manage AR content and system settings.                 |
+| Feedback         | Optional reviews or comments users can leave about the AR experience.          |
+
+<img width="601" height="562" alt="Class Diagram - SpectRA drawio" src="https://github.com/user-attachments/assets/60dd6b09-688e-4d4a-8462-c4351fc85302" />
 
 ----
 
