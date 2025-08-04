@@ -1,1 +1,10 @@
-Welcome to the SpectRA wiki!
+**Welcome to the SpectRA wiki!**
+
+SpectRA is an augmented reality (AR) mobile application designed to enhance the way students, visitors, and staff interact with the university campus. By leveraging Unity with AR Foundation, Firebase Cloud, and Google ARCore Services, SpectRA delivers an immersive, real-time guided tour experience.
+
+Users can recognize campus buildings and points of interest through their mobile device’s camera, view interactive 3D models, access historical and functional information, and receive AR-based navigation guidance. The project follows an Agile Scrum methodology to ensure iterative development, continuous feedback, and alignment with user needs.
+
+# SPRINTS
+[Sprint 0: Product Definition](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-0-%E2%80%90-Product-Definition)
+
+# CEREMONIES
