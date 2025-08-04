@@ -205,9 +205,9 @@ To determine the main functional requirements of the **SpectRA** system, the fol
 
 ----
 
-# **Architecture Design (Jean)**
+# **Section 4. Architecture Design (Jean)**
 
-## 3.1 System Architecture Design – Scope
+## 4.1 System Architecture Design – Scope
 
 The scope of the architecture design for the MVP (Minimum Viable Product) is focused on delivering a functional, interactive, and immersive augmented reality experience for campus visitors and students. While the complete solution envisions a fully integrated platform with personalized user journeys, real-time analytics, multilingual support, and institution-wide scalability, the MVP will include the following key features:
 
@@ -242,6 +242,28 @@ The scope of the architecture design for the MVP (Minimum Viable Product) is foc
 - Support for iOS platform (initial focus on Android).
 
 By limiting the MVP to the above scope, the project aims to deliver a focused and testable solution that validates the core AR experience, while laying a scalable foundation for future development.
+
+# 4.2 System Dimensions and Non-Functional Requirements
+
+| **Metric**                 | **Description**                                                                 |
+|---------------------------|---------------------------------------------------------------------------------|
+| Concurrent Users           | Up to 100 users simultaneously during peak campus hours.                        |
+| Daily Active Users (DAU)   | Estimated 250 users per day (visitors, students, and staff combined).         |
+| Requests per Second (RPS)  | Average: 10–15 RPS; Peak capacity: up to 50 RPS.                                |
+| Maximum Response Time      | 4 seconds for AR content retrieval.                                             |
+| Data Volume                | ~1GB of storage for 3D models and metadata.                                     |
+| Mobile App Size            | APK size must not exceed 250 MB.                                                |
+
+| **Category**       | **Requirement**                                                                                   |
+|--------------------|--------------------------------------------------------------------------------------------------|
+| Performance        | - 95% of requests must respond in under 4 seconds.<br>- Cloud scaling supported.                  |
+| Usability          | - Intuitive interface for all users.<br>- Supports guided and free exploration.                   |
+| Security           | - Firebase Authentication.<br>- RBAC for admin panel.<br>- HTTPS enforced.                        |
+| Availability       | - 99.5% uptime SLA.<br>- Daily data backups.                                                      |
+| Accessibility      | - WCAG 2.1 AA compliant (where applicable).<br>- Optional audio/captions.                         |
+| Maintainability    | - Modular microservices.<br>- Documented APIs and architecture.                                   |
+| Portability        | - Android-focused MVP.<br>- Dockerized backend for cross-environment support.                     |
+
 
 ----
 
