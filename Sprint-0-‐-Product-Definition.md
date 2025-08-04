@@ -207,6 +207,42 @@ To determine the main functional requirements of the **SpectRA** system, the fol
 
 # **Architecture Design (Jean)**
 
+## 3.1 System Architecture Design – Scope
+
+The scope of the architecture design for the MVP (Minimum Viable Product) is focused on delivering a functional, interactive, and immersive augmented reality experience for campus visitors and students. While the complete solution envisions a fully integrated platform with personalized user journeys, real-time analytics, multilingual support, and institution-wide scalability, the MVP will include the following key features:
+
+### In-Scope (MVP Features)
+
+- Mobile application with AR-based building recognition.
+
+- Visualization of 3D models over recognized campus buildings.
+
+- Display of basic information such as building name, description, and key services.
+
+- RESTful backend service for managing content and serving client requests.
+
+- User profile creation and basic session management.
+
+- Admin panel for content updates (limited to web interface for managing building data).
+
+## Out-of-Scope (Deferred for Future Iterations)
+
+- Advanced personalization based on user type (e.g., student, staff, visitor).
+
+- Indoor navigation and AR wayfinding features.
+
+- Integration with institutional systems (e.g., academic schedules, event calendars).
+
+- Real-time usage analytics and heatmaps.
+
+- Push notifications and in-app messaging.
+
+- Full multilingual support.
+
+- Support for iOS platform (initial focus on Android).
+
+By limiting the MVP to the above scope, the project aims to deliver a focused and testable solution that validates the core AR experience, while laying a scalable foundation for future development.
+
 ----
 
 # **Interface Design (Daniel)**
