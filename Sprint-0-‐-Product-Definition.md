@@ -297,6 +297,9 @@ By limiting the MVP to the above scope, the project aims to deliver a focused an
 - **Firebase** services will handle backend needs without requiring complex server-side development.
 - Additional packages and plugins will be chosen to keep complexity low and integration simple.
 
+## 4.5 System Components Diagram
+
+![System Components Diagram](https://github.com/user-attachments/assets/d93b422b-800c-4ccf-a39c-dad85fc180f5)
 
 ----
 
