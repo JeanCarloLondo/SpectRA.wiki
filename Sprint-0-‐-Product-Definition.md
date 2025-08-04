@@ -277,6 +277,27 @@ By limiting the MVP to the above scope, the project aims to deliver a focused an
 
 <img width="601" height="562" alt="Class Diagram - SpectRA drawio" src="https://github.com/user-attachments/assets/60dd6b09-688e-4d4a-8462-c4351fc85302" />
 
+## 4.4 Component Description 
+
+## Description of System Components
+
+| Component         | Description                                                                 | Technologies                                                                 |
+|------------------|-----------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| **User Interface** | Front-end interface that allows users to interact with the AR experience.    | Unity UI Toolkit, Unity XR Interaction Toolkit                              |
+| **AR Engine**      | Core module responsible for rendering AR objects and interactions.           | Unity AR Foundation, ARCore (Android), ARKit (iOS)                          |
+| **Data Layer**     | Responsible for storing and retrieving relevant information for the AR content. | Firebase Realtime Database or Firebase Firestore                            |
+| **Authentication** | Manages user authentication and session control.                            | Firebase Authentication                                                     |
+| **Content Manager**| Loads and organizes the 3D models, textual data, or multimedia linked to physical locations or objects. | Unity Asset Management, Firebase Storage                                    |
+| **Location Service**| Provides geolocation or QR code scanning to trigger specific AR content.     | Unity GPS Plugins or QR Code Scanner libraries                              |
+| **Analytics Module**| Collects usage data for improvement and evaluation.                         | Firebase Analytics                                                           |
+| **Deployment Layer**| Facilitates application build and deployment to supported platforms.         | Unity Build System (Android, iOS), Google Play Console, Xcode               |
+
+### Notes:
+- All components will be developed using **Unity** as the primary framework.
+- **Firebase** services will handle backend needs without requiring complex server-side development.
+- Additional packages and plugins will be chosen to keep complexity low and integration simple.
+
+
 ----
 
 # **Interface Design (Daniel)**
