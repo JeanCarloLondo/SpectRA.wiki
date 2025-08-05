@@ -207,8 +207,8 @@ To better understand the implementation possibilities and differentiate SpectRA 
 ### 2.2.1 1. [ARitize™ Tour Guide (by NexTech AR)](https://www.nextechar.com/aritize-3d)
 
 - **Screenshots:**  
-<img width="1082" height="1304" alt="image" src="https://github.com/user-attachments/assets/4a8b9d5b-6cc6-4bbb-a6a0-4fef9ae8895a" />
-<img width="1200" height="1228" alt="image" src="https://github.com/user-attachments/assets/fc8eb32a-fa8e-4e51-835c-6f273b9b081a" />
+<img width="500" height="395" alt="image" src="https://github.com/user-attachments/assets/4a8b9d5b-6cc6-4bbb-a6a0-4fef9ae8895a" />
+<img width="500" height="395" alt="image" src="https://github.com/user-attachments/assets/fc8eb32a-fa8e-4e51-835c-6f273b9b081a" />
 
 
 - **Key Features:**
@@ -244,9 +244,9 @@ To better understand the implementation possibilities and differentiate SpectRA 
 
 - **Screenshots:**  
   
-<img width="478" height="308" alt="line" src="https://github.com/user-attachments/assets/cf5a2ac7-325c-4d19-9a5f-c15a58d7c6b0" />
+<img width="500" height="395" alt="line" src="https://github.com/user-attachments/assets/cf5a2ac7-325c-4d19-9a5f-c15a58d7c6b0" />
 
-<img width="478" height="308" alt="lline2" src="https://github.com/user-attachments/assets/3ca247ce-150f-4991-b166-59c13529f0b6" />
+<img width="500" height="395" alt="lline2" src="https://github.com/user-attachments/assets/3ca247ce-150f-4991-b166-59c13529f0b6" />
 
 
 - **Key Features:**
