@@ -362,3 +362,24 @@ By combining a lightweight, modular mobile client with a serverless, scalable ba
 ----
 
 # **Interface Design (Daniel)**
+<img width="1028" height="695" alt="image" src="https://github.com/user-attachments/assets/6ad3b7ae-364e-4dc8-9ca8-b5b8af0481ea" />
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Campo | Descripción
+-- | --
+ID | CP-001
+Nombre | Visualización de información de edificio con cámara AR
+Módulo | Escaneo AR
+Objetivo | Verificar que el sistema reconoce correctamente un edificio y muestra su información al escanear con la cámara.
+Precondiciones | - El usuario ha iniciado sesión en la app- La cámara del dispositivo tiene permisos habilitados- El edificio está en el catálogo del sistema
+Entradas | El usuario apunta la cámara del celular hacia el Bloque 19 (edificio físico).
+Pasos |  
+1. Abrir la app y hacer login.2. Pulsar el botón “EXPLORA”.3. Apuntar la cámara hacia el Bloque 19.4. Esperar la superposición AR. |  
+Resultado Esperado | La app reconoce el edificio y muestra una superposición con: - Nombre del edificio: “Bloque 19 - Ingenierías” - Horario: “Lunes a viernes 6 am - 9 pm” - Breve historia - Opcional: botón para más información
+Resultado Obtenido | (Este campo se llena luego de la prueba real)
+Postcondiciones | La app continúa mostrando información contextual mientras el edificio esté enfocado.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
