@@ -363,17 +363,17 @@ By combining a lightweight, modular mobile client with a serverless, scalable ba
 
 # **Interface Design**
 <img width="1028" height="695" alt="image" src="https://github.com/user-attachments/assets/6ad3b7ae-364e-4dc8-9ca8-b5b8af0481ea" />
-##Caso de Prueba: Exploración de edificio usando realidad aumentada
+## Test Case: Building exploration using augmented reality
 
-| Campo                | Descripción |
-|----------------------|-------------|
-| **ID**               | CP-001 |
-| **Nombre**           | Visualización de información de edificio con cámara AR |
-| **Módulo**           | Escaneo AR |
-| **Objetivo**         | Verificar que el sistema reconoce correctamente un edificio y muestra su información al escanear con la cámara. |
-| **Precondiciones**   | - El usuario ha iniciado sesión en la app  <br> - La cámara del dispositivo tiene permisos habilitados <br> - El edificio está en el catálogo del sistema |
-| **Entradas**         | El usuario apunta la cámara del celular hacia el Bloque 19 (edificio físico). |
-| **Pasos**            | 1. Abrir la app y hacer login. <br> 2. Pulsar el botón “EXPLORA”. <br> 3. Apuntar la cámara hacia el Bloque 19. <br> 4. Esperar la superposición AR. |
-| **Resultado Esperado** | La app reconoce el edificio y muestra una superposición con: <br> - Nombre del edificio: “Bloque 19 - Ingenierías” <br> - Horario: “Lunes a viernes 6 am - 9 pm” <br> - Breve historia <br> - Opcional: botón para más información |
-| **Resultado Obtenido** | *(Este campo se llena luego de la prueba real)* |
-| **Postcondiciones**  | La app continúa mostrando información contextual mientras el edificio esté enfocado. |
+| Field                 | Description |
+|-----------------------|-------------|
+| **ID**                | TC-001 |
+| **Name**              | Display building information with AR camera |
+| **Module**            | AR Scanning |
+| **Objective**         | Verify that the system correctly recognizes a building and displays its information when scanned using the camera. |
+| **Preconditions**     | - The user is logged into the app <br> - The device camera has permissions enabled <br> - The building is registered in the system’s catalog |
+| **Inputs**            | The user points the phone camera at Building 19 (physical structure). |
+| **Steps**             | 1. Open the app and log in. <br> 2. Tap the “EXPLORE” button. <br> 3. Point the camera at Building 19. <br> 4. Wait for the AR overlay to appear. |
+| **Expected Result**   | The app recognizes the building and displays an overlay with: <br> - Building name: “Building 19 - Engineering” <br> - Opening hours: “Monday to Friday, 6 am - 9 pm” <br> - Short history <br> - Optional: a button for more details |
+| **Actual Result**     | *(To be filled in after executing the test)* |
+| **Postconditions**    | The app continues to show contextual information as long as the building remains in focus. |
