@@ -273,7 +273,7 @@ To better understand the implementation possibilities and differentiate SpectRA 
 # **Section 3. User Story Mapping and Backlog Product (Emanuel & developers)**
 
 [User Story Mapping](https://miro.com/welcomeonboard/c2tCcVhYRkhsUTEvVlVDT0JTQVh1azIwWGl6cnJaNS9zOUN1ajQ1aVBTSDN5QVVQaGVEdFhzWnlhcTN1VlpxcHdFdlpodDJhRXUrbEJ1a1RyN3BSY0duL3drdHZ0dkNuSC9xemNwWWNqWWk0amdZay9DVnV1cDRHaXVrdUswcXJ0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=144428775086)
-![Story mapping](https://github.com/user-attachments/assets/629fde67-d198-4ae3-aad4-e94e62a0235b)
+![Story mapping](https://github.com/user-attachments/assets/15c8d7c3-406c-487c-8c40-824a9d4303e1)
 
 ----
 
