@@ -363,7 +363,8 @@ By combining a lightweight, modular mobile client with a serverless, scalable ba
 
 # **Interface Design**
 <img width="1028" height="695" alt="image" src="https://github.com/user-attachments/assets/6ad3b7ae-364e-4dc8-9ca8-b5b8af0481ea" />
-## Test Case: Building exploration using augmented reality
+
+### Test Case: Building exploration using augmented reality
 
 | Field                 | Description |
 |-----------------------|-------------|
