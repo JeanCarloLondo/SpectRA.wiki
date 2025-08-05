@@ -198,6 +198,75 @@ To determine the main functional requirements of the **SpectRA** system, the fol
 | Multimedia | 2 | 0 | 2 | 0 |
 | **TOTAL** | **13** | **7** | **5** | **1** |
 
+## 2.2 Exploration of Background Applications
+
+To better understand the implementation possibilities and differentiate SpectRA from existing solutions, we analyzed three AR-based applications in the educational and touristic domain. These applications offer features similar to those intended in our system and serve as references for best practices and innovation gaps.
+
+---
+
+### 2.2.1 1. [ARitize™ Tour Guide (by NexTech AR)](https://www.nextechar.com/aritize-3d)
+
+- **Screenshots:**  
+<img width="1082" height="1304" alt="image" src="https://github.com/user-attachments/assets/4a8b9d5b-6cc6-4bbb-a6a0-4fef9ae8895a" />
+<img width="1200" height="1228" alt="image" src="https://github.com/user-attachments/assets/fc8eb32a-fa8e-4e51-835c-6f273b9b081a" />
+
+
+- **Key Features:**
+  - Augmented reality for location-based tours.
+  - 3D models overlayed on real-world spaces.
+  - Interactive points of interest (POIs) and guided navigation.
+
+- **Differentiating Factor:**
+  While ARitize focuses on commercial and cultural tourism (museums, historic sites), **SpectRA** adapts this concept to **academic settings**, enhancing the **university onboarding experience** for new students and staff with tailored academic content.
+
+---
+
+### 2.2.2 2. [Assemblr EDU](https://edu.assemblrworld.com/)
+
+- **Screenshots:**  
+  
+<img width="500" height="395" alt="eduweb1" src="https://github.com/user-attachments/assets/7cfb08d9-c72e-4e3c-9fdc-9b1f5cf85ff5" />
+
+<img width="500" height="395" alt="eduweb2" src="https://github.com/user-attachments/assets/f16c19e1-8c25-4eb2-83bb-211b6b48e8c3" />
+
+
+- **Key Features:**
+  - Educational AR experiences.
+  - Multimedia content embedding (text, video, quizzes).
+  - User-friendly content creation for educators.
+
+- **Differentiating Factor:**
+  Assemblr focuses on **in-classroom educational content delivery**, while **SpectRA** applies AR for **outdoor, real-world navigation** and **contextual discovery of institutional resources**.
+
+---
+
+### 2.2.3 3. [Just a Line (by Google)](https://experiments.withgoogle.com/justaline)
+
+- **Screenshots:**  
+  
+<img width="478" height="308" alt="line" src="https://github.com/user-attachments/assets/cf5a2ac7-325c-4d19-9a5f-c15a58d7c6b0" />
+
+<img width="478" height="308" alt="lline2" src="https://github.com/user-attachments/assets/3ca247ce-150f-4991-b166-59c13529f0b6" />
+
+
+- **Key Features:**
+  - Simple AR drawing tool.
+  - Real-time collaboration.
+  - Spatial tracking for mobile AR.
+
+- **Differentiating Factor:**
+  Although Just a Line is minimalist, its **real-time spatial anchoring** inspired the design of **SpectRA's AR directional arrows and point markers**, repurposed for **campus navigation** rather than freeform AR sketching.
+
+---
+
+### Summary Table
+
+| App Name            | Type                 | Shared Features                         | SpectRA’s Unique Element                         |
+|---------------------|----------------------|------------------------------------------|--------------------------------------------------|
+| ARitize Tour Guide  | Tourism / Guide      | AR POIs, 3D models, guided navigation    | Academic context, onboarding for students        |
+| Assemblr EDU        | Educational Platform | Multimedia, interactivity, AR content    | Outdoor campus use, not just classroom learning  |
+| Just a Line         | Experimental AR      | Real-time AR overlays and spatial sync   | Functional AR arrows and markers for wayfinding  |
+
 
 ----
 
