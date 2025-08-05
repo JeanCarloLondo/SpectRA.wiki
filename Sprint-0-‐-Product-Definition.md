@@ -270,7 +270,7 @@ To better understand the implementation possibilities and differentiate SpectRA 
 
 ----
 
-# **Section 3. User Story Mapping and Backlog Product (Emanuel & developers)**
+# **Section 3. User Story Mapping and Backlog Product**
 
 [User Story Mapping](https://miro.com/welcomeonboard/c2tCcVhYRkhsUTEvVlVDT0JTQVh1azIwWGl6cnJaNS9zOUN1ajQ1aVBTSDN5QVVQaGVEdFhzWnlhcTN1VlpxcHdFdlpodDJhRXUrbEJ1a1RyN3BSY0duL3drdHZ0dkNuSC9xemNwWWNqWWk0amdZay9DVnV1cDRHaXVrdUswcXJ0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=144428775086)
 ![Story mapping](https://github.com/user-attachments/assets/15c8d7c3-406c-487c-8c40-824a9d4303e1)
@@ -433,7 +433,7 @@ By combining a lightweight, modular mobile client with a serverless, scalable ba
 
 ----
 
-# **Interface Design**
+# **Section 5. Interface Design**
 <img width="1028" height="695" alt="image" src="https://github.com/user-attachments/assets/6ad3b7ae-364e-4dc8-9ca8-b5b8af0481ea" />
 
 ## Test Case: Building exploration using augmented reality
