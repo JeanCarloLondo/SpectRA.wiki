@@ -19,3 +19,19 @@ With a clear understanding of the objectives, we began dividing tasks among team
 
 ![Imagen de WhatsApp 2025-07-30 a las 15 08 33_72ce2c94](https://github.com/user-attachments/assets/e50ee503-be77-4d1e-96ad-fd897e876f58)
 <img width="1357" height="730" alt="image" src="https://github.com/user-attachments/assets/35cb682f-f24f-4361-a6d0-c31c84156b73" />
+
+## Week 4: Reflection after the Presentation
+
+During this week, our team continued with the normal rhythm of classes, but we also had an important milestone: our first presentation to the client and professors. Although we had worked hard and ensured that everything was technically correct, we realized that when it came to presenting, we got confused. This lack of coordination caused our presentation to look disorganized, with no clear order between team members.
+
+We honestly felt embarrassed because we know we could have done better. However, this experience gave us an important lesson: it is not enough to have the work done, we also need to show it with confidence and structure. Despite these difficulties, we believe the client was quite satisfied with the results, as the core idea and effort behind the project were evident.
+
+As a team, we are committed to improving our organization and communication for Sprint 1. We are motivated to learn from our mistakes and continue building something meaningful. At the end of the day, we recognize that we gave our best, and that is something we value deeply as a group.
+
+## Week 5: A Short Weekly due to Exams
+
+This week was marked by midterm exams, so our team did not have as much time to meet or advance collectively. To adapt to the situation, we opted for a short weekly session where we mainly focused on distributing the pending work for Sprint 1.
+
+The programmers began to explore and learn their respective technical tools to be ready for implementation. Meanwhile, the rest of the team, including roles such as design, documentation, and coordination, took the time to decide how to approach their pending tasks in a more effective way.
+
+Even though the workload of exams reduced our availability, we remain confident that we are on the right track. These small steps, even during a busy week, help us stay aligned and ensure that everyone knows their responsibilities moving forward.
