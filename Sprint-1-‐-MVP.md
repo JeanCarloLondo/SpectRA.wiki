@@ -38,7 +38,13 @@ Value Proposition | SpectRA’s unique value lies in bringing Augmented Reality 
 Product Life Cycle | SpectRA will follow a typical digital product life cycle, with clear strategies for each stage:  - Introduction (MVP – Sprint 1): Deliver a functional prototype focused on core navigation and informational overlays for EAFIT.  - Growth: Expand features (events integration, cultural content, gamification) and scale to other universities. Marketing efforts will focus on adoption by students and institutional stakeholders.  - Maturity: Establish SpectRA as a standard AR solution for academic institutions across Colombia and potentially Latin America. Partnerships and customizations for universities will be key.  - Decline (Long-term): Adapt by introducing new technologies (VR, mixed reality) or pivoting to other educational markets if AR adoption patterns shift.
 
 ---
-# Section 5. Implementation (Daniel)
+# Section 5. Implementation (Jean)
+
+Section | Description
+-- | --
+Timeline | The implementation will follow an Agile methodology with Sprints of 2 weeks each. This ensures flexibility, fast iterations, and constant feedback.  Sprint 0 (Preparation): Team formation, tool setup, backlog definition.  Sprint 1 (MVP): Deliver a functional prototype with AR navigation and building information overlays at EAFIT.  Sprint 2: Improve AR interactions, add event markers, refine UI/UX.  Sprint 3: Expand database integration, implement Firebase authentication, test with pilot users.  Sprint 4: Final refinements, usability testing, and preparation for presentation.
+Key Milestones | -  Sprint 0 completed: Team roles defined, backlog created, architecture designed.  -  Sprint 1 (MVP): First functional demo of AR navigation and overlays.  -  Sprint 2: Integration of event system and UI/UX improvements.  -  Sprint 3: Firebase integration (database + authentication).  -  Sprint 4: Usability testing, bug fixes, and final release.
+Required Resources | - Human Resources:    - Scrum Master & Architect (leadership, coordination, technical vision).    - 2 Developers (Unity, AR SDKs, Firebase integration).    - UX Designer (interfaces, accessibility, usability).    - Product Designer & Tester (quality assurance, unbiased testing).  - Technological Resources:    - Unity 3D (development environment).    - AR Foundation / ARCore / ARKit (AR support).    - Firebase (database + authentication).    - GitHub (version control and collaboration).    - Mobile Devices (testing on Android/iOS).  - Other Resources:    - Time allocation for weekly meetings.    - Access to EAFIT campus for real-world testing.
 
 ---
 # Code development (Tomas & Alejandro)
@@ -47,4 +53,4 @@ Product Life Cycle | SpectRA will follow a typical digital product life cycle, w
 # Functional Test Case Design (Emanuel)
 
 ---
-# Software Quality Checklist (Emanuel & Developers)
+# Software Quality Checklist (Daniel & Developers)
