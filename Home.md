@@ -10,3 +10,5 @@ Users can recognize campus buildings and points of interest through their mobile
 # CEREMONIES
 - [Week 2](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-2-contact-with-the-challenge-supervisor-via-microsoft-teams)
 - [Week 3](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-3-virtual-meeting-with-the-challenge-supervisor)
+- [Week 4](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-4-reflection-after-the-presentation)
+- [Week 5](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-5-a-short-weekly-due-to-exams)
