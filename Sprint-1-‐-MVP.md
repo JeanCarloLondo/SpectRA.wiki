@@ -12,6 +12,12 @@ Long-term Objectives | - Expand the app to multiple campuses and universities.  
 ---
 # Section 2. Business Description (Jean)
 
+Section | Description
+-- | --
+History and Background | The project originated under the guidance of Professor Juan Carlos Arbeláez, who challenged us to explore the potential of Augmented Reality (AR) as a solution to everyday problems. Thanks to the inspiration of Professor Liliana, our team decided to focus on bringing AR to the EAFIT University campus. The core idea was to allow people to enjoy AR experiences without the need for complex devices, simply by using their smartphones. Key milestones so far include:  - Establishing AR as the technological foundation of the project.  - Defining EAFIT as the initial implementation context.  - Structuring the team and assigning clear roles.  - Designing the first MVP to validate feasibility.
+Mission and Vision | Mission: To enhance the academic and cultural experience of the university community through interactive and accessible AR experiences, making learning and campus exploration engaging and immersive.  Vision: To position SpectRA as a pioneering tool in higher education, expanding its scope to multiple campuses and becoming a benchmark in AR-driven immersive learning.
+Values | - Accessibility: AR experiences should be available to anyone with a smartphone, without the need for expensive or complex devices.  - Innovation: Constantly exploring creative uses of AR to improve learning and exploration.  - Collaboration: Building a product shaped by teamwork, professors’ input, and students’ creativity.  - Learning-by-doing: As students, we value growth, experimentation, and the opportunity to learn through challenges.  These values are deeply embedded in our team culture, guiding not only how we build the solution but also how we collaborate and evolve as a group.
+
 ---
 # Section 3. Market Analysis (Jean)
 
