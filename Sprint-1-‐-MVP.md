@@ -21,6 +21,13 @@ Values | - Accessibility: AR experiences should be available to anyone with a sm
 ---
 # Section 3. Market Analysis (Jean)
 
+Section | Description
+-- | --
+Market Research | The global Augmented Reality (AR) in education market is growing rapidly. According to a report by MarketsandMarkets (2023), the AR education sector is projected to reach $13.8 billion by 2028, with a CAGR of 16.2%. This reflects the increasing adoption of immersive learning technologies by universities and schools worldwide.  Locally, Colombian universities are actively investing in digital transformation to improve student experiences. EAFIT, for example, has embraced innovation as a core value, which aligns perfectly with SpectRA’s vision.
+Market Segmentation | Our solution is designed for different user groups within the university ecosystem:  - New students: Need orientation to navigate campus and understand available services.  - Visitors: Require quick and simple information about buildings, events, and history.  - Staff & faculty: Benefit from administrative and informational features.  Future segmentation could include other universities and educational institutions in Colombia and Latin America.
+Target Customers | The primary target customers are students and visitors of EAFIT University, who will directly interact with SpectRA for campus navigation, historical content, and building information.  Key insights:  - Students value speed, accessibility, and interactivity in digital tools.  - Visitors prioritize clarity and simplicity when exploring the campus.  - Both groups prefer using mobile-based solutions over specialized AR devices due to convenience and cost.
+Competitive Analysis | Several global AR solutions provide inspiration and competition:  - Google Lens: Strength in powerful recognition and wide adoption, but lacks tailored academic experiences.  - IKEA Place: Demonstrates high-quality AR visualization, but focuses on retail rather than education.  - ZapWorks / ARLOOPA: Provide AR content creation platforms, but require higher technical knowledge and do not focus on campus experiences.  SpectRA’s advantage: A context-specific AR solution for universities, starting with EAFIT, with a strong emphasis on accessibility, usability, and campus-specific content. Weakness at this stage: being an MVP, scalability and content variety are still under development.
+
 ---
 # Section 4. Product or service (Daniel)
 
