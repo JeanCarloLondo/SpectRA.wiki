@@ -49,6 +49,25 @@ Required Resources | - Human Resources:    - Scrum Master & Architect (leadershi
 ---
 # Code development (Tomas & Alejandro)
 
+## Functional Compliance
+
+- **User Story #1 – Recognize Buildings:**
+Partially implemented. The ML model is integrated with the camera input and can recognize one campus building (Building 19). However, accuracy is currently limited to ~70% (below the >90% acceptance criterion). Recognition time is within expected limits, and the app displays the correct building name when identified. Additional dataset expansion is required to achieve the planned performance. (TO IMPROVE)
+
+- **User Story #2 – View Contextual Overlays:**
+Only partially addressed. The current MVP provides a very basic overlay that displays the building’s name once it is recognized. Other contextual information (e.g., type, description, metadata) and dynamic updates have not yet been implemented. (TO DO)
+
+- **User Story #3 – Visualize Structures with ML Insights:**
+Implemented successfully. The ML model integrates with the AR overlay, and recognized buildings trigger visualization with relevant contextual information. Although 3D models are not included at this stage, the core functionality of linking recognition to dynamic AR content has been achieved. (COMPLETED)
+
+## Technical Development Management
+
+**Version Control (Git):** Git was used effectively for collaboration and code tracking. Each user story and task was managed through issues and commits in the GitHub repository.
+
+**Repository Content:** The repository contains the complete codebase for MVP1, including ML model integration, camera processing, and the minimal UI for recognition and overlay.
+
+**MVP Integrity:** The current state of MVP1 reflects the planned scope for Sprint 1, albeit with partial fulfillment of some acceptance criteria. The baseline functionality (recognition + overlay) is in place, serving as a foundation for further iterations.
+
 ---
 # Functional Test Case Design (Emanuel)
 
