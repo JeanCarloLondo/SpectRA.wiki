@@ -1,4 +1,4 @@
-# Section 1. Executive Summary (Jean)
+# Section 1. Executive Summary
 
 Section | Description
 -- | --
@@ -10,7 +10,7 @@ Competition | There are well-known AR applications in the market, such as Google
 Short-term Objectives | Sprint 1 is focused on delivering a functional MVP. The goal is to showcase a working prototype aligned with the defined backlog for Sprint 1, proving the feasibility of our approach and setting the foundation for future iterations.
 Long-term Objectives | - Expand the app to multiple campuses and universities.  - Integrate AI-driven recommendations and adaptive learning experiences.  - Establish SpectRA as a benchmark tool for immersive learning in higher education.
 ---
-# Section 2. Business Description (Jean)
+# Section 2. Business Description
 
 Section | Description
 -- | --
@@ -19,7 +19,7 @@ Mission and Vision | Mission: To enhance the academic and cultural experience of
 Values | - Accessibility: AR experiences should be available to anyone with a smartphone, without the need for expensive or complex devices.  - Innovation: Constantly exploring creative uses of AR to improve learning and exploration.  - Collaboration: Building a product shaped by teamwork, professors’ input, and students’ creativity.  - Learning-by-doing: As students, we value growth, experimentation, and the opportunity to learn through challenges.  These values are deeply embedded in our team culture, guiding not only how we build the solution but also how we collaborate and evolve as a group.
 
 ---
-# Section 3. Market Analysis (Jean)
+# Section 3. Market Analysis
 
 Section | Description
 -- | --
@@ -29,7 +29,7 @@ Target Customers | The primary target customers are students and visitors of EAF
 Competitive Analysis | Several global AR solutions provide inspiration and competition:  - Google Lens: Strength in powerful recognition and wide adoption, but lacks tailored academic experiences.  - IKEA Place: Demonstrates high-quality AR visualization, but focuses on retail rather than education.  - ZapWorks / ARLOOPA: Provide AR content creation platforms, but require higher technical knowledge and do not focus on campus experiences.  SpectRA’s advantage: A context-specific AR solution for universities, starting with EAFIT, with a strong emphasis on accessibility, usability, and campus-specific content. Weakness at this stage: being an MVP, scalability and content variety are still under development.
 
 ---
-# Section 4. Product or service (Jean)
+# Section 4. Product or service
 
 Section | Description
 -- | --
@@ -38,7 +38,7 @@ Value Proposition | SpectRA’s unique value lies in bringing Augmented Reality 
 Product Life Cycle | SpectRA will follow a typical digital product life cycle, with clear strategies for each stage:  - Introduction (MVP – Sprint 1): Deliver a functional prototype focused on core navigation and informational overlays for EAFIT.  - Growth: Expand features (events integration, cultural content, gamification) and scale to other universities. Marketing efforts will focus on adoption by students and institutional stakeholders.  - Maturity: Establish SpectRA as a standard AR solution for academic institutions across Colombia and potentially Latin America. Partnerships and customizations for universities will be key.  - Decline (Long-term): Adapt by introducing new technologies (VR, mixed reality) or pivoting to other educational markets if AR adoption patterns shift.
 
 ---
-# Section 5. Implementation (Jean)
+# Section 5. Implementation
 
 Section | Description
 -- | --
@@ -47,7 +47,7 @@ Key Milestones | -  Sprint 0 completed: Team roles defined, backlog created, arc
 Required Resources | - Human Resources:    - Scrum Master & Architect (leadership, coordination, technical vision).    - 2 Developers (Unity, AR SDKs, Firebase integration).    - UX Designer (interfaces, accessibility, usability).    - Product Designer & Tester (quality assurance, unbiased testing).  - Technological Resources:    - Unity 3D (development environment).    - AR Foundation / ARCore / ARKit (AR support).    - Firebase (database + authentication).    - GitHub (version control and collaboration).    - Mobile Devices (testing on Android/iOS).  - Other Resources:    - Time allocation for weekly meetings.    - Access to EAFIT campus for real-world testing.
 
 ---
-# Code development (Tomas & Alejandro)
+# Code development
 
 ## Functional Compliance
 
@@ -69,7 +69,7 @@ Implemented successfully. The ML model integrates with the AR overlay, and recog
 **MVP Integrity:** The current state of MVP1 reflects the planned scope for Sprint 1, albeit with partial fulfillment of some acceptance criteria. The baseline functionality (recognition + overlay) is in place, serving as a foundation for further iterations.
 
 ---
-# Functional Test Case Design (Emanuel)
+# Functional Test Case Design
 
 
 ## Evidence of Test Execution  
@@ -119,10 +119,166 @@ There is a clear logical connection between:
 Thus, all test cases are requirements-driven, and no tests were performed outside the scope of the defined User Stories.  
 
 ---
-# Software Quality Checklist (Daniel & Developers)
+# Software Quality Checklist
 ---
 
-## 📌 Code Management & Best Practices
+## Naming Standards for SpectRA Project
+
+**Purpose**
+
+To ensure readability, maintainability, and consistency across the codebase, the SpectRA team follows Microsoft’s official .NET naming conventions adapted for Unity C# projects.
+
+**This allows:**
+
+- Easier collaboration between developers.
+
+- Code that matches industry standards.
+
+- Compatibility with static analysis tools and CI pipelines.
+
+**General Rules**
+
+**Use PascalCase for:**
+
+- Classes (BuildingRecognizer, OverlayManager)
+
+- Methods (StartRecognition(), CloseOverlay())
+
+- Properties (RecognitionAccuracy, BuildingName)
+
+- Namespaces (SpectRA.Core, SpectRA.AR)
+
+**Use camelCase for:**
+
+- Local variables (accuracyScore, elapsedTime)
+
+- Private fields (prefix with _) → _currentBuilding, _overlayUI
+
+- Method parameters (buildingId, frameData)
+
+- Use ALL_CAPS with underscores for constants:
+
+**MAX_RECOGNITION_TIME**
+
+ **MIN_CONFIDENCE_THRESHOLD**
+
+- Avoid abbreviations unless widely recognized (e.g., UI, AR, ID).
+
+- Boolean variables should be prefixed with is, has, or can:
+
+- isRecognized, hasOverlay, canClose.
+
+**Unity-Specific Conventions**
+
+- Scripts: Class name = Script filename.
+
+**BuildingRecognizer.cs → contains public class BuildingRecognizer.**
+
+- MonoBehaviour lifecycle methods must follow Unity’s official casing:
+
+**Start(), Update(), OnTriggerEnter().**
+
+- GameObjects and Prefabs: Use PascalCase, descriptive names.
+
+- MainCamera, Building19Model, AROverlayCanvas.
+
+**Folders in Assets/:**
+
+- Use PascalCase, group by feature/module → Assets/AR, Assets/UI, Assets/Models.
+
+### **Commits & Branches**
+
+- Branching strategy: GitHub Flow.
+
+**Branch names:**
+
+- Feature branches → feature/building-recognition
+
+- Bugfix branches → bugfix/overlay-close-issue
+
+- Hotfix branches → hotfix/ml-accuracy-threshold
+
+- Commit messages: Use imperative tone, English, and concise:
+
+**Add overlay UI for recognized buildings**
+
+**Fix bug in recognition accuracy calculation**
+
+**overlay fixed**
+
+### **References**
+
+- Microsoft. (n.d.). C# Coding Conventions (C# Programming Guide). Retrieved from:
+https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
+
+- Unity Community. (2023). Unity C# Coding Standards. Retrieved from:
+https://github.com/UnityCommunity/Unity-Coding-Standards
+
+---
+
+## **Static Code Analysis for SpectRA**
+
+**Purpose**
+
+To improve code quality, enforce naming standards, and detect potential bugs early, the SpectRA team integrated a static code analysis tool into the development workflow.
+
+### Tool Used: StyleCop Analyzers + SonarQube
+
+**StyleCop Analyzers: Enforces C# coding conventions (naming, spacing, readability).**
+
+**SonarQube (Community Edition): Detects code smells, duplicated code, complexity issues, and potential bugs.**
+
+### Configuration
+
+- StyleCop Analyzers
+
+- Integrated via NuGet package: StyleCop.Analyzers.
+
+- Ruleset used: Microsoft C# Guidelines (default).
+
+- Strict mode enabled: warnings treated as errors to enforce standards.
+
+- Auto-formatting enabled in IDE (Visual Studio / Rider) to fix minor style issues automatically (indentation, spacing).
+
+### SonarQube
+
+- Integrated with GitHub Actions workflow:
+
+- On every pull request, code is analyzed.
+
+- If quality gate fails (critical bugs, code smells), PR cannot be merged.
+
+### Configured Quality Gate:
+
+- Code coverage ≥ 70%
+
+- Zero critical bugs
+
+- Maintainability rating ≥ B
+
+### Workflow Integration
+
+- Developer workflow
+
+- While coding, StyleCop highlights issues in the IDE (e.g., variable naming, missing XML comments).
+
+- Developers fix issues before committing.
+
+### Justification
+
+- StyleCop: Lightweight, easy to enforce C# conventions, directly linked to our Naming Standards
+
+- SonarQube: Industry-standard tool, helps detect deeper issues (e.g., dead code, poor complexity) beyond style.
+
+- Ensures the codebase remains clean, consistent, and maintainable as the project grows.
+
+### References
+
+- StyleCop Analyzers: https://github.com/DotNetAnalyzers/StyleCopAnalyzers
+
+- SonarQube Documentation: https://docs.sonarsource.com/sonarqube/latest/
+
+## Code Management & Best Practices
 - [ ] Has a branching strategy (GitFlow, GitHub Flow, Trunk Based Development) been defined and documented in the Wiki?  
 - [ ] Is there a Continuous Integration (CI) pipeline configured to run tests and analysis automatically?  
 - [X] Is at least one static analysis tool (SonarQube, ESLint, Pylint, etc.) being used and its configuration documented?  
@@ -130,27 +286,27 @@ Thus, all test cases are requirements-driven, and no tests were performed outsid
 
 ---
 
-## 📌 Functionality
+## Functionality
 - [X] Does the system allow full building scans and save the information without data loss?  
 - [X] Are the main use cases and test scenarios documented in the Wiki?  
 - [ ] Are errors in the scanning process handled with clear messages for the user?  
 
 ---
 
-## 📌 Security
+## Security
 - [ ] Does the application require authentication and enforce user roles/permissions?  
 - [ ] Are there access and change audit logs available?  
 
 ---
 
-## 📌 Performance
+## Performance
 - [X] Is the average scan processing time within the defined threshold (< 5 sec in tests)?  
 - [ ] Were load and stress tests executed and documented in the Wiki?  
 - [X] Can the application work with limited connectivity or offline mode?  
 
 ---
 
-## 📌 Usability
+## Usability
 - [ ] Is the interface intuitive and understandable for non-technical users?  
 - [ ] Are accessibility criteria met (color contrast, font sizes, keyboard navigation)?  
 - [X] Was usability testing performed with end users or prototypes?  
@@ -158,7 +314,7 @@ Thus, all test cases are requirements-driven, and no tests were performed outsid
 
 ---
 
-## 📌 Maintainability & Documentation
+## Maintainability & Documentation
 - [X] Does the code follow clean code conventions and proper documentation?  
 - [X] Are there unit and integration tests with sufficient coverage (> 70%)?  
 - [ ] Are logging and monitoring in place to detect production issues?  
@@ -166,13 +322,13 @@ Thus, all test cases are requirements-driven, and no tests were performed outsid
 
 ---
 
-## 📌 Compatibility & Portability
+## Compatibility & Portability
 - [ ] Does the application run on all intended devices/OS (Android, iOS, Web, etc.)?  
 - [X] Is the system compatible with different cameras or scanning sensors (if applicable)?  
 - [ ] Is it possible to migrate data between versions without loss?  
 
 ---
 
-### 📄 Results
+### Results
 - Total criteria: 23  
 - Criteria met: 11  
