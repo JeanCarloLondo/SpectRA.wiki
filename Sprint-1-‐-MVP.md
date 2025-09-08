@@ -54,3 +54,59 @@ Required Resources | - Human Resources:    - Scrum Master & Architect (leadershi
 
 ---
 # Software Quality Checklist (Daniel & Developers)
+---
+
+## 📌 Code Management & Best Practices
+- [ ] Has a branching strategy (GitFlow, GitHub Flow, Trunk Based Development) been defined and documented in the Wiki?  
+- [ ] Is there a Continuous Integration (CI) pipeline configured to run tests and analysis automatically?  
+- [X] Is at least one static analysis tool (SonarQube, ESLint, Pylint, etc.) being used and its configuration documented?  
+- [X] Are naming standards followed for classes, functions, variables, and commits?  
+
+---
+
+## 📌 Functionality
+- [X] Does the system allow full building scans and save the information without data loss?  
+- [X] Are the main use cases and test scenarios documented in the Wiki?  
+- [ ] Are errors in the scanning process handled with clear messages for the user?  
+
+---
+
+## 📌 Security
+- [ ] Does the application require authentication and enforce user roles/permissions?  
+- [ ] Are there access and change audit logs available?  
+
+---
+
+## 📌 Performance
+- [X] Is the average scan processing time within the defined threshold (< 5 sec in tests)?  
+- [ ] Were load and stress tests executed and documented in the Wiki?  
+- [X] Can the application work with limited connectivity or offline mode?  
+
+---
+
+## 📌 Usability
+- [ ] Is the interface intuitive and understandable for non-technical users?  
+- [ ] Are accessibility criteria met (color contrast, font sizes, keyboard navigation)?  
+- [X] Was usability testing performed with end users or prototypes?  
+- [ ] Are error and confirmation messages clear for each user action?  
+
+---
+
+## 📌 Maintainability & Documentation
+- [X] Does the code follow clean code conventions and proper documentation?  
+- [X] Are there unit and integration tests with sufficient coverage (> 70%)?  
+- [ ] Are logging and monitoring in place to detect production issues?  
+- [X] Is the system architecture documented?  
+
+---
+
+## 📌 Compatibility & Portability
+- [ ] Does the application run on all intended devices/OS (Android, iOS, Web, etc.)?  
+- [X] Is the system compatible with different cameras or scanning sensors (if applicable)?  
+- [ ] Is it possible to migrate data between versions without loss?  
+
+---
+
+### 📄 Results
+- Total criteria: 23  
+- Criteria met: 11  
