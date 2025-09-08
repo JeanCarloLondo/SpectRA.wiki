@@ -71,6 +71,53 @@ Implemented successfully. The ML model integrates with the AR overlay, and recog
 ---
 # Functional Test Case Design (Emanuel)
 
+
+## Evidence of Test Execution  
+
+The functional test cases designed for **Sprint 1** were executed on the MVP using the Unity-built APK.  
+
+Execution steps included:  
+
+1. Downloading and installing the APK.  
+2. Opening the application.  
+3. Pointing the camera towards **Building 19** (the only dataset available at this stage).  
+4. Verifying recognition accuracy, recognition time, and overlay behavior.  
+
+Results were documented against the predefined acceptance criteria of each User Story.  
+
+<img src="https://github.com/user-attachments/assets/f5082353-94c3-4a11-bf59-d80d66cc930e" width="300">
+
+<img src="https://github.com/user-attachments/assets/50f22036-959f-4b7c-bef4-285d72429952" width="300">
+
+<img src="https://github.com/user-attachments/assets/dea2a205-e461-4bd7-881a-e7cbfcff9b18" width="300">
+
+
+
+---
+
+## Bugs Reported  
+
+During test execution, the following issues were identified:  
+
+| User Story | Test Case ID | Description | Status | Bug ID / Notes |
+|------------|--------------|-------------|--------|----------------|
+| **HU #1 – Recognize Buildings** | CP1.1 | Accuracy should be >90%. Current model achieves ~70%. | ❌ Fail | **Bug #1 – Low ML accuracy (TO IMPROVE)** |
+| **HU #1 – Recognize Buildings** | CP1.4 | Overlay should close when user taps the close button. | ✅ Pass (after fix) | Bug previously found and resolved during development. |
+| **HU #2 – View Contextual Overlays** | CP2.3 | Overlay should show name, type, and short description. Current MVP only shows building name. | ❌ Fail | **Bug #2 – Missing metadata in overlays (TO DO)** |
+| **HU #3 – Visualize Structures with ML Insights** | CP3.3 | Overlay should remain aligned with real-world object. | ✅ Pass | Works for overlay; 3D alignment not implemented (out of MVP scope). |
+
+---
+
+## Connection HU → CP → Bugs  
+
+There is a clear logical connection between:  
+
+- **User Stories (HU)** defined in Sprint 1.  
+- Their **Acceptance Criteria**, which were converted into **Functional Test Cases (CP)**.  
+- The **Bugs reported** during execution, which directly reflect failures in meeting those acceptance criteria.  
+
+Thus, all test cases are requirements-driven, and no tests were performed outside the scope of the defined User Stories.  
+
 ---
 # Software Quality Checklist (Daniel & Developers)
 ---
