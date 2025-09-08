@@ -1,5 +1,20 @@
 # Section 1. Executive Summary
 
+# Business Model Canvas – SpectRA
+
+| **Key Partners** | **Key Activities** | **Value Propositions** |
+|------------------|--------------------|-------------------------|
+| • University (campus access & building data) <br> • AR/ML libraries (Unity, TensorFlow Lite) <br> • Cloud providers (for data hosting) <br> • Development team (students) | • Develop AR recognition system <br> • Train ML model on campus buildings <br> • Build mobile Unity app (Android/iOS) <br> • Test and improve accuracy <br> • Maintain dataset of buildings | • Recognize campus buildings in <3s <br> • Accuracy target >90% (continuous improvement) <br> • Real-time overlays with building info <br> • Interactive learning and navigation experience <br> • Foundation for future AR expansion (3D models, metadata) |
+
+| **Customer Relationships** | **Customer Segments** | **Key Resources** |
+|-----------------------------|------------------------|-------------------|
+| • Intuitive and easy-to-use UI <br> • Feedback loop for students to report errors <br> • Continuous updates with new buildings and features | • University visitors (new students, parents, guests) <br> • Current students exploring campus <br> • Academic staff (research, teaching tools) | • Unity + C# codebase <br> • Trained ML model <br> • Mobile devices with camera <br> • Building dataset (starting with Block 19) <br> • GitHub repo & CI/CD pipeline |
+
+| **Channels** |
+|--------------|
+| • Mobile app (APK distribution initially, later Play Store/App Store) <br> • University website or internal portals <br> • Word of mouth within campus community |
+
+
 Section | Description
 -- | --
 Business Description | SpectRA is an innovative project that leverages Augmented Reality (AR) to enhance the university campus experience. By combining AR visualization with real-time information from Firebase, SpectRA allows students and visitors to interact with historical, cultural, and academic points of interest in a dynamic and engaging way. The value proposition lies in making learning and campus exploration both educational and interactive.
