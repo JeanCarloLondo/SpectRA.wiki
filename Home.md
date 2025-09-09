@@ -12,3 +12,7 @@ Users can recognize campus buildings and points of interest through their mobile
 - [Week 3](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-3-virtual-meeting-with-the-challenge-supervisor)
 - [Week 4](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-4-reflection-after-the-presentation)
 - [Week 5](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-5-a-short-weekly-due-to-exams)
+- [Week 6](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-6-priorities-from-other-courses)
+- [Week 7](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-7-beginning-the-development-phase)
+- [Week 8](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-8-sprint-delivery-delayed)
+- [Week 9](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-9-preparing-the-mvp-presentation)
