@@ -35,3 +35,41 @@ This week was marked by midterm exams, so our team did not have as much time to 
 The programmers began to explore and learn their respective technical tools to be ready for implementation. Meanwhile, the rest of the team, including roles such as design, documentation, and coordination, took the time to decide how to approach their pending tasks in a more effective way.
 
 Even though the workload of exams reduced our availability, we remain confident that we are on the right track. These small steps, even during a busy week, help us stay aligned and ensure that everyone knows their responsibilities moving forward.
+
+## Week 6: Priorities from Other Courses
+
+This week our team faced a common challenge for university students: balancing multiple academic responsibilities. Due to deadlines in other subjects, we had to temporarily shift our focus to preparing projects and assignments that required immediate attention.
+
+As a result, we were unable to start the development phase as planned. However, we maintained communication through WhatsApp and ensured that each member was aware of their responsibilities for the upcoming sprint. Even if we did not make technical progress, this week allowed us to recharge and reorganize our agenda for what was coming next.
+
+![Imagen de WhatsApp 2025-09-02 a las 14 59 08_0089fd19](https://github.com/user-attachments/assets/3986a336-941a-4e96-ad27-47f632d0575b)
+
+## Week 7: Beginning the Development Phase
+
+After the break from the previous week, this one marked the official start of development. The developers began coding the first functional components of SpectRA, exploring the use of AR frameworks and integrating them with our planned features.
+
+Meanwhile, the rest of the team concentrated on improving documentation, refining diagrams, and ensuring that our vision was clearly aligned with the client’s expectations. We also held several virtual meetings to set concrete deadlines, redistribute tasks, and keep everyone on track.
+
+Although progress was gradual, this week represented the turning point where ideas started to become a tangible product.
+
+<img width="1839" height="817" alt="image" src="https://github.com/user-attachments/assets/ac52540f-2499-454c-8523-71dceace3501" />
+
+## Week 8: Sprint Delivery Delayed
+
+This week was originally designated for the delivery of Sprint 1. However, the reality of development presented several obstacles: unexpected bugs, a learning curve with the AR tools, and the pressure of other university projects and midterm exams.
+
+Fortunately, the professors granted us an additional week to polish our work. This extra time gave us breathing room to stabilize the code and resolve critical errors. Despite the delays, we kept our motivation high and saw this situation as an opportunity to deliver a more complete and functional version of our MVP.
+
+<img width="1497" height="820" alt="image" src="https://github.com/user-attachments/assets/d99ce5fd-5ff7-4124-a8d9-ce6b08f78604" />
+
+
+## Week 9: Preparing the MVP Presentation
+
+This was the most crucial week so far: the moment to present a Minimum Viable Product (MVP) of SpectRA. Our MVP focused on recognizing Building 19, one of the most iconic spots on the campus. Through our trained machine learning model, we were able to correctly identify the building and link it to the AR experience.
+
+The team worked intensively on both the technical demo and the presentation narrative, ensuring we could showcase not only the functionality but also the vision of SpectRA as a scalable solution for the university.
+
+We rehearsed several times to avoid repeating the mistakes of previous presentations, assigning clear speaking roles and preparing visual aids. The final result was a viable MVP that reflected the effort, collaboration, and resilience of the whole team.
+
+<img width="471" height="767" alt="image" src="https://github.com/user-attachments/assets/295185af-4f72-4b3a-b1d8-0b7d249f3bd2" />
+
