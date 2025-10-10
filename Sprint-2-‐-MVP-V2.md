@@ -292,3 +292,56 @@ Using the monthly totals above, the plan reaches monthly revenue ≥ fixed cost 
 - Expenses: include staff stipends, minor hardware/software costs, and marketing materials.
 
 - Net Profit: positive due to university sponsorship covering initial R&D and infrastructure.
+
+### Balance and break-even point
+
+<img width="800" height="600" alt="image" src="https://github.com/user-attachments/assets/17fc0bd7-cd84-4d4b-937c-94df458bdb28" />
+
+## Annual Projection Summary
+
+### Marketing and Sales Strategy
+
+- Target Audience: University institutions and educational organizations seeking innovative and immersive ways to enhance student learning through augmented reality.
+
+- Justification: The educational technology (EdTech) market is rapidly expanding, with institutions actively adopting digital and immersive learning solutions. This aligns with SpectRA’s value proposition of offering interactive and spatially contextualized experiences.
+
+- **Promotion and Sales Channels:**
+
+- Partnerships with universities through innovation and digital transformation offices.
+
+- Demonstration events, educational fairs, and pilot programs.
+
+- Digital marketing via LinkedIn, academic forums, and university websites.
+
+- Word-of-mouth promotion through students and professors involved in pilot tests.
+
+### Finance
+
+- Pre-operation Budget: Includes all necessary items such as equipment (computers, testing devices), software licenses, materials for prototypes, technical services, and legal registration costs.
+
+- Operating Costs: Divided into fixed (staff, utilities, hosting, administrative expenses) and variable (modeling services, travel, materials) costs.
+
+- Total Pre-operational Budget: COP 19,700,000 (≈ USD 5,040), fully covered by university support and the founding team’s contribution.
+
+### Projection
+
+- Total Annual Revenues: COP 252,000,000 (≈ USD 64,430).
+
+- Total Annual Expenses: COP 53,000,000 (≈ USD 13,550).
+
+- Net Annual Profit: COP 199,000,000 (≈ USD 50,880).
+
+- Break-even Point: Achieved in Month 1, due to institutional contracts and low operating overhead.
+
+- Growth Outlook: Gradual increase in institutional clients (from 1 to 6 per year), with proportional growth in 3D model and training service sales.
+
+### Balance
+
+| **Category**            | **Description** |
+| ------------------------ | --------------- |
+| **Assets**              | Software infrastructure, development equipment, and intellectual property. |
+| **Liabilities**         | None in the first year (project supported by the university). |
+| **Equity**              | Founders’ contribution in development effort and technical assets. |
+| **Financial Structure** | Healthy and sustainable — no external debt, positive cash flow, and growing profit margins. |
+
+
