@@ -73,3 +73,40 @@ We rehearsed several times to avoid repeating the mistakes of previous presentat
 
 <img width="471" height="767" alt="image" src="https://github.com/user-attachments/assets/295185af-4f72-4b3a-b1d8-0b7d249f3bd2" />
 
+
+## Week 10: Reflecting on Sprint 1 Feedback
+
+After presenting our first sprint, we took this week to carefully reflect on the feedback received from both the professors and the client. Their comments were incredibly valuable in helping us identify what worked well and what still needed improvement.
+
+We were pleased to hear that our presentation had shown significant progress compared to Sprint 0 — especially in terms of structure, confidence, and visual clarity. The positive remarks motivated us deeply, as they confirmed that our efforts to improve communication and teamwork were paying off.
+
+As a team, we took the time to analyze every piece of feedback, from technical suggestions to design and usability notes. This process allowed us to redefine priorities for the next development cycle. More importantly, it strengthened our sense of unity — we genuinely felt that SpectRA was no longer just an academic challenge, but a shared vision we were building together.
+
+
+## Week 11: Sprint 2 Planning and Task Assignment
+
+This week marked the beginning of Sprint 2 planning. We gathered as a team to discuss new objectives, review the backlog, and clearly assign responsibilities based on each member’s strengths. The atmosphere during our meetings was collaborative and focused, as everyone was eager to contribute to the project’s next phase.
+
+We organized development tasks around both new features and improvements suggested after Sprint 1. The developers aligned their goals for implementing the next AR functionalities, while the design and documentation teams prepared updated diagrams, user flows, and testing plans.
+
+A highlight of this week was Daniel — our UX specialist — taking the initiative to start learning Unity. His enthusiasm to support the development team by bridging the gap between design and technical implementation truly exemplified our team’s growing synergy. By the end of the week, we had a clear roadmap and renewed motivation to bring SpectRA closer to its full potential.
+
+
+
+## Week 12: A Quiet Week with Academic Priorities
+
+This week was relatively calm in terms of SpectRA’s progress, as most of us were occupied with demanding academic projects from other courses, particularly in telematics and systems engineering. Balancing multiple deadlines proved challenging, but we managed to maintain communication and ensure that everyone remained informed about upcoming sprint objectives.
+
+Although technical development slowed down, we focused on finalizing pending documentation and refining our testing strategies. We also revisited the user stories to ensure consistency between the project vision and the practical implementation planned for the next sessions.
+
+Even in a week with limited progress, our commitment remained firm. We saw this short pause as a necessary breather before diving into a more intense development phase in the following week.
+
+
+
+## Week 13: Final Preparations and Demo Readiness
+
+This week represented the culmination of our efforts for Sprint 2. After weeks of planning, research, and coding, we finally reached a stage where SpectRA was ready for demonstration. The team conducted internal tests to verify that the main features — including building recognition, AR overlays, and interactive information panels — worked seamlessly and met performance expectations.
+
+We also began preparing the pitch presentation, aiming to make it not only technically solid but also engaging and inspiring. Having learned from our earlier experiences, we prioritized clarity, storytelling, and visual coherence. Each team member took ownership of their segment, ensuring that our delivery would feel unified and confident.
+
+There was a sense of excitement in the air — a mix of nerves and pride. Seeing SpectRA come to life through functional demos reminded us of how far we had come since those early brainstorming sessions. We closed the week with optimism and anticipation, ready to showcase the evolution of our project and the teamwork that made it possible.
