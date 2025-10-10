@@ -271,3 +271,24 @@ Using the monthly totals above, the plan reaches monthly revenue ≥ fixed cost 
 - Support package is recurring and provides predictable monthly revenue; consider bundling with Standard/Premium licenses at a discount.
 
 - Per-student fees are optional and useful if an institution prefers per-seat billing; they require high adoption to be a meaningful revenue stream.
+
+### Projection in the first year of operation:
+
+## Monthly Financial Projection
+
+| **Month**                     | **1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10** | **11** | **12** |
+| :----------------------------- | -----: | -----: | -----: | -----: | -----: | -----: | -----: | -----: | -----: | -----: | -----: | -----: |
+| **Estimated Clients or Sales** | 1 | 1 | 2 | 2 | 3 | 3 | 4 | 4 | 5 | 5 | 6 | 6 |
+| **Revenues (COP)**             | 6,000,000 | 6,000,000 | 12,000,000 | 12,000,000 | 18,000,000 | 18,000,000 | 24,000,000 | 24,000,000 | 30,000,000 | 30,000,000 | 36,000,000 | 36,000,000 |
+| **Expenses (COP)**             | 3,500,000 | 3,500,000 | 3,800,000 | 3,800,000 | 4,200,000 | 4,200,000 | 4,600,000 | 4,600,000 | 5,000,000 | 5,000,000 | 5,400,000 | 5,400,000 |
+| Total (COP) | Clients: 42 | Revenue: 252,000,000 | Expenses: 53,000,000 | Net Profit: 199,000,000 COP |
+
+**Notes:**
+
+- Estimated Clients: represents institutions or paying entities (e.g., universities or schools) adopting SpectRA licenses or pilot services.
+
+- Revenues: assume most are pilot institutional licenses (6,000,000 COP each), with some upgraded to standard licenses mid-year.
+
+- Expenses: include staff stipends, minor hardware/software costs, and marketing materials.
+
+- Net Profit: positive due to university sponsorship covering initial R&D and infrastructure.
