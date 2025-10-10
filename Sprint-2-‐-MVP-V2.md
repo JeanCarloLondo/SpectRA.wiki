@@ -429,3 +429,40 @@ The goal of this usability test is to evaluate how effectively and intuitively u
 - The overlay and info display are easy to read and interact with.
 
 - Trust and satisfaction increase as the app shows verified data and multimedia content.
+
+# Automated Software Testing Strategy
+
+## Recommended Testing Tools (Unity)
+
+
+| **Type of Test**       | **Recommended Tool**               | **Description**                                                                                           |
+| ----------------------- | ---------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| **Unit Tests**          | Unity Test Framework (NUnit-based) | For testing individual scripts, logic, and algorithms in isolation.                                       |
+| **Integration Tests**   | Unity Test Runner + Play Mode Tests | For verifying interactions between AR modules, ML recognition, and UI components.                         |
+| **E2E (End-to-End)**    | AltTester Unity SDK                | For simulating full user flows within the Unity app (camera → recognition → overlay → info display).       |
+| **Performance Tests**   | Unity Performance Testing Package  | For validating recognition time, rendering FPS, and memory usage.                                         |
+
+## Testing Coverage Table
+
+| **Functionality**                         | **Type of Test**           | **Justification**                                                                                                                                    |
+| ----------------------------------------- | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Recognize buildings**                   | Unit / Performance         | Tests the ML model accuracy and response time. Automated tests validate that recognition accuracy stays >70% and responses occur within <3 seconds.  |
+| **Visualize structures with ML insights** | Integration / E2E          | Ensures the ML output correctly triggers AR visualizations and overlays in real time, maintaining alignment with real-world objects.                 |
+| **View contextual overlays**              | Integration                | Confirms that recognized buildings dynamically display accurate overlays with readable text and updated metadata.                                    |
+| **See building info**                     | Integration / Unit         | Verifies that the app retrieves and displays updated building information (name, hours, services) after recognition.                                 |
+| **View service schedules**                | Integration                | Checks that schedule data is fetched and formatted correctly from the backend when a building is recognized.                                         |
+| **Explore history**                       | Unit / Integration         | Ensures that verified historical content is retrieved and displayed correctly when the user accesses building history.                               |
+| **Access multimedia content**             | Integration / E2E          | Validates that photos and videos are loaded efficiently and match the selected building context.                                                     |
+| **Trust displayed data**                  | Property / Integration     | Automatically checks data freshness and validation flags from the backend to guarantee information reliability.                                      |
+| **Provide real-time interaction**         | Performance / E2E          | Measures latency between recognition, overlay updates, and user interactions, ensuring real-time responsiveness.                                     |
+| **Optimize loading**                      | Performance                | Monitors loading times and memory usage when switching buildings or multimedia assets.                                                               |
+| **Get directional guidance**              | Integration / E2E          | Simulates navigation flow to verify that directional guidance is accurate and updates correctly in AR view.                                          |
+| **Locate points of interest**             | Integration                | Verifies that POI markers are correctly positioned relative to user location and building coordinates.                                               |
+| **Display dynamic content**               | Integration / Unit         | Ensures dynamic data (services, images, text) updates in response to backend changes.                                                                |
+| **Use profiles**                          | Unit / Integration         | Tests user profile storage and retrieval, ensuring that preferences are applied consistently.                                                        |
+| **Save preferences**                      | Unit                       | Validates the saving and loading of user preferences (language, AR mode, etc.) in local storage.                                                     |
+| **Manage content**                        | Integration                | Confirms admin or content manager operations update building and history data correctly.                                                             |
+| **Use common multimedia formats**         | Unit / Integration         | Tests compatibility with common formats (.mp4, .jpg, .png) to ensure consistent playback and display.                                                |
+| **View external resources**               | Integration                | Validates correct loading of external links (e.g., maps, documents) inside the Unity WebView.                                                        |
+| **Open links in-app**                     | E2E                        | Ensures external links open within the app environment without breaking user context.                                                                |
+| **Use app as a guest**                    | E2E                        | Simulates a complete user flow without login, ensuring all guest-accessible features work correctly.                                                 |
