@@ -14,3 +14,7 @@
 - [Week 7](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-7-beginning-the-development-phase)
 - [Week 8](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-8-sprint-delivery-delayed)
 - [Week 9](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-9-preparing-the-mvp-presentation)
+- [Week 10](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-10-reflecting-on-sprint-1-feedback)
+- [Week 11](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-11-sprint-2-planning-and-task-assignment)
+- [Week 12](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-12-a-quiet-week-with-academic-priorities)
+- [Week 13](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-13-final-preparations-and-demo-readiness)
