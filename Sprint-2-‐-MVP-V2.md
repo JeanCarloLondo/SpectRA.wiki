@@ -344,4 +344,88 @@ Using the monthly totals above, the plan reaches monthly revenue ≥ fixed cost 
 | **Equity**              | Founders’ contribution in development effort and technical assets. |
 | **Financial Structure** | Healthy and sustainable — no external debt, positive cash flow, and growing profit margins. |
 
+---
 
+# Usability Testing Protocol
+
+## 1. Objective
+
+The goal of this usability test is to evaluate how effectively and intuitively users can explore building information within the AR Campus Explorer app. The test focuses on verifying whether users can understand the interface, access relevant information, and trust the data displayed about campus buildings.
+
+## 2. Participants
+
+- Target users: University visitors and students.
+
+- Profile: Individuals unfamiliar with all campus buildings but with basic mobile app experience.
+
+- Sample size: 5–7 participants (initial evaluation phase).
+
+## 3. Test Environment
+
+- Device: Android smartphone with AR capabilities.
+
+- Setting: Outdoor campus area (near Building 19 and other landmarks).
+
+- Prototype version: Sprint 2 functional build (AR recognition and info overlays enabled).
+
+## 4. Tasks
+
+| **#** | **Task Description** | **Expected Outcome** |
+| :--: | -------------------- | -------------------- |
+| **T1** | Open the app and point the camera at a building to trigger recognition. | The system identifies the building and displays its name within 3 seconds. |
+| **T2** | Observe the building information overlay and read its details (name, type, description). | The overlay appears clearly and the text is legible. |
+| **T3** | Tap on the overlay to view extended building details (e.g., services and schedule). | A detailed info panel is displayed with correct and current data. |
+| **T4** | Explore available multimedia content (photos/videos) for the recognized building. | User can view and navigate the content without confusion. |
+| **T5** | Compare information between two buildings by moving the camera from one to another. | Overlay updates dynamically with the new building’s information. |
+| **T6** | Return to the main screen and close the information panel. | The user exits smoothly without errors or confusion. |
+
+## 5. Hypotheses
+
+| **ID** | **Hypothesis** |
+| :--: | ---------------- |
+| **H1** | Users will successfully recognize a building and access its details within **10 seconds**. |
+| **H2** | The information overlay will be perceived as **clear and visually aligned** with the real-world view. |
+| **H3** | At least **80% of users** will find the process of exploring building information intuitive. |
+| **H4** | The trust in displayed data increases when the content includes verified schedules and services. |
+| **H5** | The inclusion of multimedia (photos/videos) will enhance user satisfaction by **≥20%**. |
+
+## 6. Research Questions
+
+| **ID** | **Question** |
+| :--: | ---------------- |
+| **Q1** | Do users understand how to trigger building recognition easily? |
+| **Q2** | Can users clearly read and interpret the overlaid information? |
+| **Q3** | Is the transition between buildings smooth and consistent? |
+| **Q4** | How confident do users feel about the accuracy of the data displayed? |
+| **Q5** | Does the multimedia content improve engagement and comprehension? |
+
+## 7. Evaluation Criteria
+
+| **Metric**                 | **Description**                                          | **Measurement Method**   | **Target**          |
+| --------------------------- | -------------------------------------------------------- | ------------------------ | ------------------- |
+| **Task Success Rate**       | Percentage of tasks completed correctly.                 | Observation checklist    | ≥ 90%               |
+| **Recognition Time**        | Time between pointing the camera and seeing the name.    | Stopwatch / app logs     | ≤ 3 seconds         |
+| **Readability & Alignment** | Clarity of overlay text and accuracy of AR positioning.  | Participant feedback     | ≥ 4/5 satisfaction  |
+| **User Satisfaction**       | Overall user experience rating.                         | Post-test questionnaire  | ≥ 4/5               |
+| **Error Rate**              | Frequency of recognition or navigation errors.           | Observation              | ≤ 10%               |
+| **Trust Level**             | User confidence in the accuracy of displayed information.| Likert scale             | ≥ 4/5               |
+
+## 8. Data Collection Methods
+
+- Direct observation during task completion.
+
+- Screen recording (if allowed).
+
+- Post-test questionnaire with Likert-scale and open-ended questions.
+
+- Notes on behavioral cues (hesitations, confusion, corrections).
+
+## 9. Expected Results
+
+- The usability test is expected to confirm that:
+
+- Users can identify buildings quickly and accurately.
+
+- The overlay and info display are easy to read and interact with.
+
+- Trust and satisfaction increase as the app shows verified data and multimedia content.
