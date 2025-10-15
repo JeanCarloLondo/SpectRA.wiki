@@ -346,6 +346,19 @@ Using the monthly totals above, the plan reaches monthly revenue ≥ fixed cost 
 
 ---
 
+## Bugs Reported  
+
+During test execution, the following issues were identified:  
+
+| User Story | Test Case ID | Description | Status | Bug ID / Notes |
+|------------|--------------|-------------|--------|----------------|
+| **HU #1 – Recognize Buildings** | CP1.1 | Accuracy should be >90%. Current model achieves ~70%. | ❌ Fail | **Bug #1 – Low ML accuracy (TO IMPROVE)** |
+| **HU #1 – Recognize Buildings** | CP1.4 | Overlay should close when user taps the close button. | ✅ Pass (after fix) | Bug previously found and resolved during development. |
+| **HU #2 – View Contextual Overlays** | CP2.3 | Overlay should show name, type, and short description. Current MVP only shows building name. | ❌ Fail | **Bug #2 – Missing metadata in overlays (TO DO)** |
+| **HU #3 – Visualize Structures with ML Insights** | CP3.3 | Overlay should remain aligned with real-world object. | ✅ Pass | Works for overlay; 3D alignment not implemented (out of MVP scope). |
+
+---
+
 # Usability Testing Protocol
 
 ## 1. Objective
