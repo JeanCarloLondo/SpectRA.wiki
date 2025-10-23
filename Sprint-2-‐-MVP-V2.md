@@ -352,10 +352,13 @@ During test execution, the following issues were identified:
 
 | User Story | Test Case ID | Description | Status | Bug ID / Notes |
 |------------|--------------|-------------|--------|----------------|
-| **HU #1 – Recognize Buildings** | CP1.1 | Accuracy should be >90%. Current model achieves ~70%. | ❌ Fail | **Bug #1 – Low ML accuracy (TO IMPROVE)** |
-| **HU #1 – Recognize Buildings** | CP1.4 | Overlay should close when user taps the close button. | ✅ Pass (after fix) | Bug previously found and resolved during development. |
-| **HU #2 – View Contextual Overlays** | CP2.3 | Overlay should show name, type, and short description. Current MVP only shows building name. | ❌ Fail | **Bug #2 – Missing metadata in overlays (TO DO)** |
-| **HU #3 – Visualize Structures with ML Insights** | CP3.3 | Overlay should remain aligned with real-world object. | ✅ Pass | Works for overlay; 3D alignment not implemented (out of MVP scope). |
+| **HU #5 – See buildings info** | CP5.2 | Fallback for Missing Data. | ❌ Fail | **Bug #3 - the information for non-existing schedule is not provided** |
+| **HU #5 – See buildings info** | CP5.3 | Data Accuracy | ✅ Pass (after fix) | Inthe moment that a building is detected, the data is correctly showed |
+| **HU #5 – See buildings info** | CP5.4 | Close Information Overlay should be easy to execute | ✅ Pass | The clos buttom should be easily pressed in the overlay |
+| **HU #12 - View service schedules** | CP12.1 | Display of Operating Hours | ✅ Pass | the hours that were showed in the first attempt where accurate |
+| **HU #12 - View service schedules** | CP12.2 | Real-Time Data Refresh | ❌ Fail | The information is not refreshing in the app and requires reopening the app |
+| **HU #20 - Trust displayed data** | CP20.1 | Display of Last Update Date | ✅ Pass | The information showed in the app is always the newest on the data-code |
+| **HU #20 - Trust displayed data** | CP20.3 |  Data Integrity on Sync | ✅ Pass | We tried to refresh the app at a big rate and the app always showed the most recent information without colapsing |
 
 ---
 
