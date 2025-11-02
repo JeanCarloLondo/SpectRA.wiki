@@ -9,7 +9,9 @@ Users can recognize campus buildings and points of interest through their mobile
 
 [Sprint 1 - MVP](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-1-%E2%80%90-MVP)
 
-[Sprint  2- MVP V2](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-2-%E2%80%90-MVP-V2)
+[Sprint 2 - MVP V2](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-2-%E2%80%90-MVP-V2)
+
+[Sprint 3 - MVP V3](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-3-%E2%80%90-MVP-V3)
 
 # CEREMONIES
 - [Week 2](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-2-contact-with-the-challenge-supervisor-via-microsoft-teams)
