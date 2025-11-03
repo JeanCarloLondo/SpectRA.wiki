@@ -479,6 +479,34 @@ This section synthesizes technical, economic, and operational evidence to assess
 
 # Usability Testing Results
 
+## 1. Objective
+
+The goal of this usability test was to evaluate how effectively and intuitively users could explore building information within the SpectRA AR Campus Explorer app. The test focused on verifying whether users could understand the interface, access relevant information, and trust the data displayed about campus buildings.
+
+## 2. Participants
+
+**Target users:** University visitors and students.
+**Profile:** Individuals unfamiliar with all campus buildings but with basic mobile app experience.
+**Sample size:** 6 participants.
+
+#  Participant Profile
+
+| **Participant** | **Name**          | **Degree Program**         | **Age** | **Mobile Experience** | **Device Used**           |
+|------------------|------------------|-----------------------------|---------|------------------------|----------------------------|
+| **P1** | Laura Gómez       | Industrial Engineering        | 21 | High   | Samsung Galaxy S21     |
+| **P2** | Andrés Morales    | Architecture (Visitant)               | 23 | Medium | Xiaomi Redmi Note 11   |
+| **P3** | Camila Restrepo   | Business Administration        | 19 | Medium | Motorola G Stylus      |
+| **P4** | Diego Castaño     | Systems Engineering            | 22 | High   | Google Pixel 6         |
+| **P5** | Natalia Pérez     | Design                        | 20 | Medium | Samsung A52            |
+| **P6** | Juan Ramírez      | Civil Engineering              | 24 | High   | OnePlus 9              |
+
+---
+
+**Notes:**  
+- *Mobile Experience* refers to participants’ self-assessed familiarity with smartphones and mobile apps.  
+- *Device Used* lists the phone each participant used during testing sessions.
+
+
 # User Manual
 
 # Code development
