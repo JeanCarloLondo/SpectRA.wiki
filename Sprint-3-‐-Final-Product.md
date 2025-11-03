@@ -20,6 +20,48 @@ Below we identify the principal risks that could affect SpectRA’s implementati
 | **Content maintenance burden** | Admins may not update building info regularly, causing stale data. | Medium | Medium | Build easy CMS workflows; provide staff workshops and small incentives to keep entries up-to-date. | Introduce content verification badges and a feedback mechanism for users to report outdated info; prioritize in support roadmap. |
 | **Scaling technical debt** | As features accumulate, code complexity slows development. | Medium | Medium | Enforce coding standards, CI checks, and scheduled refactor time. | Plan a technical-debt sprint after the pilot to consolidate the codebase. |
 
+### Risk Analysis Notes
+
+- Acceptance threshold: Risks with "High" impact and "High/Medium" likelihood must be addressed before a broad rollout. Some medium-risk items (e.g., performance on low-end devices) can be addressed via mitigations and a documented "limited mode" for launch.
+
+- Top priorities for Sprint 3 final delivery: (1) Fix critical usability bugs (e.g., data refresh issue documented in Sprint 2); (2) Ensure robust caching and graceful degradation for cloud dependencies; (3) Improve labeling and retraining plan for ML model or reduce the recognized building scope.
+
+## 9. Conclusion — Project Viability
+
+This section synthesizes technical, economic, and operational evidence to assess whether SpectRA is viable as a pilot at EAFIT and as a product to scale to other universities.
+
+### Technical viability
+
+- **Current status:** Core MVP features exist: a Unity-based Android build that integrates ML-based building recognition, AR overlays, and Firebase-backed content. Some functional gaps remain **(e.g., recognition coverage beyond Building 19, schedule refresh bug)**. Automated testing strategy and CI are in place.
+
+- **Main technical risks:** model accuracy, device performance, backend dependency. Mitigations are feasible within the project scope (dataset expansion, model optimization, caching). The product is technically viable for a controlled pilot if the recognized building set is limited to validated targets or if additional labeling is prioritized immediately.
+
+### Economic viability
+
+**Budget & revenue model:** The pre-operation budget (~35–40 million COP estimated across contributions and university support) and the monthly fixed cost (~3.85 million COP) present a modest runway for a university pilot. The pricing model (pilot license, standard and premium institutional licenses, one-time 3D model fees, and support subscriptions) projects first‑year revenue sufficient to cover operational costs by mid-year if institutional sales materialize (as projected in Sprint 2 finances). Break-even appears achievable under the assumptions already documented (landing several institutional contracts).
+
+**Recommendation:** Proceed with a low-cost pilot that minimizes early infrastructure expenses and focuses on value demonstration to university decision makers. Use pilot data and testimonials to support institutional license sales.
+
+### Operational viability
+
+**Team & processes:** The team has a clear Agile cadence, GitHub-based version control, CI with static analysis, and a testing plan. For production-like pilot operations, allocate a small part-time role for content management and support (to handle verified entries, respond to user reports, and monitor cloud costs).
+
+**Support & maintenance:** Implement a monitoring dashboard for backend costs and usage; set a small monthly budget for ongoing cloud services (as estimated). Plan a content onboarding workshop with the university’s admin staff.
+
+### Viability verdict
+
+**Subject to the mitigations recommended above, SpectRA is viable for a controlled campus pilot at EAFIT. The pilot should:**
+
+- Limit the initial recognition scope to validated buildings OR deliver a fast dataset-collection campaign to reach acceptable accuracy for a broader set.
+
+- Fix high-priority usability bugs (notably the real-time refresh issue) before the pilot launch.
+
+- Provide a clear set of expected device specifications and a low-power mode for older devices.
+
+- Use the pilot to validate the pricing assumptions and to collect adoption and conversion KPIs.
+
+**If these conditions are met, SpectRA can deliver the expected educational and navigational value to the campus community and collect the evidence needed to pursue institutional sales, additional funding, or expansion.**
+
 ---
 
 # Usability Testing Results
