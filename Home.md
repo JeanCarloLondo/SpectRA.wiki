@@ -13,7 +13,7 @@ The application targets Android (minimum SDK 30) and iOS (minimum 13.0) platform
 
 [Sprint 2 - MVP V2](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-2-%E2%80%90-MVP-V2)
 
-[Sprint 3 - MVP V3](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-3-%E2%80%90-MVP-V3)
+[Sprint 3 - MVP V3](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-3-%E2%80%90-Final-Product)
 
 # CEREMONIES
 - [Week 2](https://github.com/JeanCarloLondo/SpectRA/wiki/CEREMONIES#week-2-contact-with-the-challenge-supervisor-via-microsoft-teams)
