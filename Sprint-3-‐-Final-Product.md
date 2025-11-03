@@ -500,11 +500,142 @@ The goal of this usability test was to evaluate how effectively and intuitively 
 | **P5** | Natalia Pérez     | Design                        | 20 | Medium | Samsung A52            |
 | **P6** | Juan Ramírez      | Civil Engineering              | 24 | High   | OnePlus 9              |
 
+## 3. Test Environment
+
+- Device: Android smartphones with ARCore support.
+
+- Setting: Outdoor campus area near Building 19 and surrounding landmarks.
+
+- Prototype version: Sprint 2 functional build (AR recognition and info overlays enabled).
+
+- Weather conditions: Clear skies, moderate sunlight.
+
+- Test duration: 10-20 minutes per participant.
+
 ---
 
 **Notes:**  
 - *Mobile Experience* refers to participants’ self-assessed familiarity with smartphones and mobile apps.  
 - *Device Used* lists the phone each participant used during testing sessions.
+
+## 4. Tasks
+
+#  User Task List
+
+| **#** | **Task Description** | **Expected Outcome** |
+|--------|----------------------|----------------------|
+| **T1** | Open the app and point the camera at a building to trigger recognition. | The system identifies the building and displays its name within **3 seconds**. |
+| **T2** | Observe the building information overlay and read its details (name, type, description). | The overlay appears clearly and the text is **legible**. |
+| **T3** | Tap on the overlay to view extended building details. | A **detailed info panel** is displayed with correct and current data. |
+| **T4** | Explore available multimedia content (photos/videos). | User can **view and navigate** the content without confusion. |
+| **T5** | Compare information between two buildings. | Overlay **updates dynamically** with the new building’s information. |
+| **T6** | Return to the main screen and close the information panel. | The user **exits smoothly** without errors or confusion. |
+
+## 5. Hypotheses
+
+| **ID** | **Hypothesis** |
+|--------|----------------|
+| **H1** | Users will successfully recognize a building and access its details within **10 seconds**. |
+| **H2** | The information overlay will be perceived as **clear** and visually aligned with the real-world view. |
+| **H3** | At least **80% of users** will find the process of exploring building information **intuitive**. |
+| **H4** | Trust in displayed data increases when the content includes **verified schedules and services**. |
+| **H5** | The inclusion of multimedia (photos/videos) enhances user satisfaction by **≥20%**. |
+
+## 6. Research Questions
+
+| **ID** | **Question** |
+|--------|--------------|
+| **Q1** | Do users understand how to **trigger building recognition** easily? |
+| **Q2** | Can users clearly **read and interpret** the overlaid information? |
+| **Q3** | Is the **transition between buildings** smooth and consistent? |
+| **Q4** | How confident do users feel about the **accuracy of the data displayed**? |
+| **Q5** | Does the **multimedia content** improve engagement and comprehension? |
+
+## 7. Evaluation Criteria
+
+| **Metric** | **Description** | **Measurement Method** | **Target** |
+|------------|----------------|-----------------------|------------|
+| **Task Success Rate** | Percentage of tasks completed correctly. | Observation checklist | ≥ 90% |
+| **Recognition Time** | Time between pointing the camera and seeing the name. | Stopwatch / app logs | ≤ 3 seconds |
+| **Readability & Alignment** | Clarity of overlay text and accuracy of AR positioning. | Participant feedback | ≥ 4/5 satisfaction |
+| **User Satisfaction** | Overall user experience rating. | Post-test questionnaire | ≥ 4/5 |
+| **Error Rate** | Frequency of recognition or navigation errors. | Observation | ≤ 10% |
+| **Trust Level** | User confidence in the accuracy of displayed information. | Likert scale | ≥ 4/5 |
+
+## 8. Data Collection Methods
+
+- Direct observation during task completion.
+
+- Screen recording (when permitted).
+
+- Post-test questionnaire with Likert-scale and open-ended questions.
+
+- Notes on behavioral cues (hesitations, confusion, corrections).
+
+## 9. Results
+
+**Participants: 6 (P1–P6)**
+
+| **Metric** | **Result** | **Target Met?** |
+|------------|------------|----------------|
+| **Task Success Rate** | 93% | ✅ |
+| **Average Recognition Time** | 2.7 seconds | ✅ |
+| **Readability & Alignment** | 4.3 / 5 | ✅ |
+| **User Satisfaction** | 4.4 / 5 | ✅ |
+| **Error Rate** | 7% | ✅ |
+| **Trust Level** | 4 / 5 | ✅ |
+
+### Qualitative Observations:
+
+- 4 out of 6 participants tried to tap overlays before recognition fully completed — perceived as minor lag.
+
+- 2 participants found text difficult to read under direct sunlight.
+
+- 1 participant accidentally closed the panel while exploring media content.
+
+- Overall comments highlighted the clarity of the overlay and usefulness of verified information.
+
+### Selected User Quotes:
+
+- “It feels futuristic. Recognition is fast and I like seeing real info instantly.” — Laura (P1)
+
+- “Sometimes the text blends with the background; maybe add a shadow.” — Andrés (P2)
+
+- “I would trust more if I could see the sources.” — Camila (P3)
+
+## 10. Analysis & Conclusions
+
+**Findings:**
+
+- The system met or exceeded all quantitative usability goals.
+
+- Recognition was quick and stable across all devices tested.
+
+- Minor visual adjustments (text contrast and panel closing mechanism) are needed to optimize outdoor usability.
+
+- Trust in the displayed data was reinforced by the inclusion of official building schedules and multimedia.
+
+**Immediate Fixes (Before Final Delivery):**
+
+- Increase overlay text contrast and font size.
+
+- Add a visible loading indicator during recognition.
+
+- Expand the close button area to improve accessibility.
+
+**Deferred for Hypothetical Sprint 4:**
+
+- Optimize video playback for low-end devices.
+
+- Expand dataset for better multi-building recognition accuracy.
+
+- Implement offline caching for content in case of network loss.
+
+## Conclusion:
+
+The SpectRA app achieved a high level of usability and user satisfaction during testing. All major metrics surpassed target values, confirming readiness for pilot deployment. Only minor visual and interaction adjustments are required before release. The product is viable for launch under controlled conditions at EAFIT.
+
+---
 
 
 # User Manual
