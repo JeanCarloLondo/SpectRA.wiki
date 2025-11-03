@@ -3,7 +3,7 @@
 1. [Sprint 0 - Product Definition](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-0-%E2%80%90-Product-Definition)
 2. [Sprint 1 - MVP](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-1-%E2%80%90-MVP)
 3. [Sprint 2 - MVP V2](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-2-%E2%80%90-MVP-V2)
-3. [Sprint 3 - MVP V3](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-3-%E2%80%90-MVP-V3)
+3. [Sprint 3 - Final Product](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-3-%E2%80%90-MVP-V3)
 
 # **Ceremonies**
 
