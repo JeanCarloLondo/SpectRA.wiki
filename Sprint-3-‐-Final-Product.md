@@ -637,9 +637,52 @@ The SpectRA app achieved a high level of usability and user satisfaction during 
 
 ---
 
-
 # User Manual
+
+---
 
 # Code development
 
+---
+
 # Deployment
+
+## Step 1 — Access the Web Portal
+
+Visit the official SpectRA deployment page hosted on our public cloud service:
+
+ https://spectra-app.cloud-demo.link
+** (provisional link)**
+
+## Step 2 — Download the Application
+
+On the web page, users will find a clear “Download SpectRA” button.
+Clicking it will automatically download the latest stable version of the app for their operating system (Android by default).
+
+## Step 3 — Launch SpectRA
+
+**Once downloaded:**
+
+- Locate the file SpectRA_Setup.exe in your downloads folder.
+
+- Run the installer and follow the on-screen instructions.
+
+- After installation, open the app and enjoy full offline and online functionality.
+
+## Accessibility
+
+- The website and download link are publicly accessible from any internet-connected device.
+
+- No authentication is required to access the download.
+
+- The cloud-hosted site ensures high availability and low latency.
+
+## Deployment Type and Reliability
+
+**This deployment follows a manual deployment model:**
+
+- The web page and downloadable build are manually updated with each stable release.
+
+- All Unity builds are verified before publishing, ensuring security and integrity of files.
+
+- The process is resilient to errors, as each update is version-controlled and backed up in cloud storage.
