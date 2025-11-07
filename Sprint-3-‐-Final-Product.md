@@ -638,7 +638,7 @@ The SpectRA app achieved a high level of usability and user satisfaction during 
 ---
 
 # User Manual
-
+https://docs.google.com/document/d/1nGqFdGjvs6GIfflKYGijC1iBUA-831lI/edit?usp=sharing&ouid=112541439973882422157&rtpof=true&sd=true
 ---
 
 # Code development
