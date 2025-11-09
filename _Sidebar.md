@@ -4,7 +4,8 @@
 2. [Sprint 1 - MVP](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-1-%E2%80%90-MVP)
 3. [Sprint 2 - MVP V2](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-2-%E2%80%90-MVP-V2)
 3. [Sprint 3 - Final Product](https://github.com/JeanCarloLondo/SpectRA/wiki/Sprint-3-%E2%80%90-Final-Product)
-4. [QA testing and results](https://github.com/JeanCarloLondo/SpectRA/wiki/QA-testing-Summary-and-results)
+
+[QA testing and results](https://github.com/JeanCarloLondo/SpectRA/wiki/QA-testing-Summary-and-results)
 
 # **Ceremonies**
 
